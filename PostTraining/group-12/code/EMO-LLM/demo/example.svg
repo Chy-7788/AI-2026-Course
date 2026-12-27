@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="448" viewBox="0 0 1120 448" role="img" aria-labelledby="title">
+<title id="title">第 12 组 跨模态情感冲突判别，视频与文本样例的四项预测均与标注一致</title>
+<rect width="1120" height="448" rx="18" fill="#10243b"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<path d="M38 36v20m9-27v34m9-39v44m9-36v28m9-21v14" stroke="#64e2c5" stroke-width="5" stroke-linecap="round"/>
+<text x="94" y="55" font-size="26" font-weight="700" fill="white">EMO-LLM　跨模态情感判别</text>
+<text x="1080" y="53" font-size="17" text-anchor="end" fill="#b4ccde">Qwen2.5-Omni-3B　/　LoRA　·　SFT 1638</text>
+<rect x="32" y="89" width="492" height="324" rx="14" fill="#1d3852"/>
+<rect x="60" y="117" width="172" height="36" rx="18" fill="#264d61"/>
+<text x="146" y="141" text-anchor="middle" font-size="17" fill="#95efda">VT　视频 + 文本</text>
+<text x="60" y="207" font-weight="bold" font-size="25" fill="white">“你这么关心我，我真的好感动。”</text>
+<path d="M60 240H496" stroke="#3a556e"/>
+<text x="60" y="284" font-size="18" fill="#bdcfdd">画面呈现负向情绪，文字表达正向情绪。</text>
+<text x="60" y="328" font-size="18" fill="#bdcfdd">模型识别出两种信号之间的冲突，</text>
+<text x="60" y="367" font-size="18" fill="#bdcfdd">综合判断为<tspan fill="#75e5c8" font-weight="bold">正向情感</tspan>。</text>
+<rect x="544" y="89" width="544" height="324" rx="14" fill="#f7fafc"/>
+<g font-size="17" fill="#587086"><text x="574" y="140">判断项</text><text x="728" y="140">模型预测</text><text x="852" y="140">人工标注</text><text x="978" y="140">对照</text></g>
+<path d="M572 164H1060" stroke="#dae4eb"/>
+<g font-size="19" fill="#18344e"><text x="574" y="202">视觉情感</text><text x="728" y="202" font-weight="bold">负向</text><text x="852" y="202">负向</text></g>
+<g transform="translate(996 195)"><circle r="14" fill="#cef4e9"/><path d="M-6 0l4 4 8-9" stroke="#00775e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<path d="M572 222H1060" stroke="#dae4eb"/>
+<g font-size="19" fill="#18344e"><text x="574" y="260">文本情感</text><text x="728" y="260" font-weight="bold">正向</text><text x="852" y="260">正向</text></g>
+<g transform="translate(996 253)"><circle r="14" fill="#cef4e9"/><path d="M-6 0l4 4 8-9" stroke="#00775e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<path d="M572 280H1060" stroke="#dae4eb"/>
+<g font-size="19" fill="#18344e"><text x="574" y="318">模态冲突</text><text x="728" y="318" font-weight="bold">存在</text><text x="852" y="318">存在</text></g>
+<g transform="translate(996 311)"><circle r="14" fill="#cef4e9"/><path d="M-6 0l4 4 8-9" stroke="#00775e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+<path d="M572 338H1060" stroke="#dae4eb"/>
+<g font-size="19" fill="#18344e"><text x="574" y="376">综合情感</text><text x="728" y="376" font-weight="bold">正向</text><text x="852" y="376">正向</text></g>
+<g transform="translate(996 369)"><circle r="14" fill="#cef4e9"/><path d="M-6 0l4 4 8-9" stroke="#00775e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+</g></svg>
