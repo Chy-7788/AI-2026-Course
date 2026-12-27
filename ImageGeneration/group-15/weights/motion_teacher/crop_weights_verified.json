@@ -1,0 +1,40 @@
+{
+  "schema": "motion_teacher_crop_weights_verified_v1",
+  "created_utc": "2026-10-29T02:25:55.671831+00:00",
+  "model_repository": "KlingTeam/LivePortrait",
+  "revision": "82a4fa6735ca58432b6ce39301b4b9ee066dea47",
+  "verified": true,
+  "verification": "Exact local and remote byte length and SHA256 versus fixed-revision LFS metadata",
+  "sha256_by_name": {
+    "det_10g.onnx": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+    "2d106det.onnx": "f001b856447c413801ef5c42091ed0cd516fcd21f2d6b79635b1e733a7109dbf",
+    "landmark.onnx": "31d22a5041326c31f19b78886939a634a5aedcaa5ab8b9b951a1167595d147db"
+  },
+  "size_by_name": {
+    "det_10g.onnx": 16923827,
+    "2d106det.onnx": 5030888,
+    "landmark.onnx": 114666491
+  },
+  "remote_path_by_name": {
+    "det_10g.onnx": "/home/jihb/人工智能大作业/weights/motion_teacher/insightface/models/buffalo_l/det_10g.onnx",
+    "2d106det.onnx": "/home/jihb/人工智能大作业/weights/motion_teacher/insightface/models/buffalo_l/2d106det.onnx",
+    "landmark.onnx": "/home/jihb/人工智能大作业/weights/motion_teacher/liveportrait/landmark.onnx"
+  },
+  "total_bytes": 136621206,
+  "receipts": {
+    "download": {
+      "path": "/home/jihb/人工智能大作业/weights/motion_teacher/crop_weight_download_receipt_20261029.json",
+      "sha256": "7e04658aa85d0d9635a5c2daeea1287659e732329f342fdbd33f5204da539dd0"
+    },
+    "sync": {
+      "path": "/home/jihb/人工智能大作业/weights/motion_teacher/crop_weight_sync_receipt_20261029.json",
+      "sha256": "e4a9fd3e13eafc21e558a9a18e9ea33516f4f743aba058a94e90e2f8190545ac"
+    },
+    "fixed_revision_metadata": {
+      "path": "/home/jihb/人工智能大作业/weights/motion_teacher/crop_weights_tree_meta_20261029.json",
+      "sha256": "6a1783ba25d7981314cbbbf5676544c1e03c4ce0918baa2035da68520b8256d4"
+    }
+  },
+  "GPU_used": false,
+  "actual_training_updates": 0
+}

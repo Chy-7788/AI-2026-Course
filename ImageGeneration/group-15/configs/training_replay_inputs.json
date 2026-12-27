@@ -1,0 +1,615 @@
+{
+  "purpose": "Historical exact071 execution requires its pinned metadata/caches/teachers; public repository intentionally excludes course images and all historical experiment trees.",
+  "references": [
+    {
+      "path": "course/ab_condition_v1/train_preflight.py",
+      "sha256": "ba2b6174a95c55f4fca477fd848fa313dda62b7c3afd4c83ecb4f163a8f191fe",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/branch_probe001.py",
+      "sha256": "cbc80e27ed9cf1bc33ee4239a9bcc35ff0853f947a0d66b5b5878713a2f951a8",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/fullG_component_state_probe015.py",
+      "sha256": "b6acce6c7567dadf1be725fbc5d193f6a48236b4e1727608f322315573b358b5",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/hidden_time_gate018/__init__.py",
+      "sha256": "b9b56f2d39b138dd326d0d133c5183aa4d06768c411b1fce8d0745798b9b4fa5",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/hidden_time_gate018/adapter.py",
+      "sha256": "39e5e2cd503286ff93ea8fb8736e4a04a3be01bdba114534517bd09794b7a1fe",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/hidden_time_gate018/runtime.py",
+      "sha256": "5ec0fc8d2eb1e02f4af6419d11e23c4ab7a9e355f9d530797cef907088eb5810",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/hidden_time_gate018/trainer.py",
+      "sha256": "862973fbed3f61e7f6b61178805ecbcfc86aa769f9df399ea4b61c03341ff4ea",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/joint_motion_capacity010.py",
+      "sha256": "5bbaf680a1e547fc53094734984d2e5cb4e132c4a5e619ea4785a78c9e25a0df",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/lp_spatial_condition006/__init__.py",
+      "sha256": "920eaec773d20976b59720e2685c87b8bb8801a0180cc66ee64698d3296fa57b",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/lp_spatial_condition006/adapter.py",
+      "sha256": "66d3169cf43f10815313aee244b0bbf619b80945d1ba0bb17706762e58097e1a",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/lp_spatial_condition006/experiment.py",
+      "sha256": "af4e1fe78ef28dd658c2b65488937e84a619367c4921d243cde3bcc04201f2e2",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/lp_spatial_condition006/prepare.py",
+      "sha256": "7bb93ca4c73ba38946641e5c6b31df7534f83736a8c801ab4fcd84f4bc3d0b1a",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/lp_spatial_condition006/runtime.py",
+      "sha256": "195161b30bd1b47f796bcc9bd0acfa8d97c65001383f522768ca17060da9680d",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/motion_delta_film031/__init__.py",
+      "sha256": "4ea4a4b11457670f46b31a937a3e9c4a2a6283bd661a83ad425e59a7385f7b00",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/motion_delta_film031/adapter.py",
+      "sha256": "31726fb17f4c5ba2cb524010654cb53a2d74f9dfdcfe60244b0beef3f4d06149",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/motion_delta_film031/prepare.py",
+      "sha256": "f9eeaa1af7db0dace1bff913d88fd07b6890eec2961300cc62ea6c13edba573f",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/motion_delta_film031/runtime.py",
+      "sha256": "526e151503d8b26f7b5f892e2cbb387af28e9811412aa74fe0ba542d8cbdd928",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/mouth_weighted_capacity009.py",
+      "sha256": "131e5e3f0f602a330cc8600ad17cde4833633b76446df7d13bdb65d8f3ccee86",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/runtime.py",
+      "sha256": "945cf6ade067529a8472b0147337c900906cbafa781531e953df608af6725a8f",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/shared_qB_pair_main016.py",
+      "sha256": "8811918d3504e5cdba391f1f2f11dcd07544dfa1e2a77b452cd39abaa318129e",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/single_teacher_capacity008.py",
+      "sha256": "a86faf3e0c0f5263cc74acb33920de8433e3279624435501fa9c13c827d6e2a5",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/train003005_film_capacity058.py",
+      "sha256": "b3e20ebedb328b42ffb8b6c4f28268da609a1f2e12073d2cd55f510793940fd9",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/train005_film_capacity054.py",
+      "sha256": "510465dcd0778825bf6aad0c4174a5b0b4f936fe4b9d1ff39db0308f16580be4",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/train66_delta_film032.py",
+      "sha256": "45b8f087b5037069f73f747b0d1579ed5d5b1c5d6b36148248188b5f599ef7a6",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/train66_region_sft025.py",
+      "sha256": "d7069eee5105c0931d40dbd53877b24c95d6a9324bf46eab6a9f4bd895e1ef61",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/train66_spatial_extract019.py",
+      "sha256": "b1ced5b9e4d033aa0b0c539babc3df39cb1432fcd08bf1e44d48c30796217a01",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/train66_standard_sft020.py",
+      "sha256": "dbcb31456d4078d5330cbe84a6b50b23586c735350692d2907712a0e4726f15b",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/train66_teacher_regions024.py",
+      "sha256": "f7c6ec57698c374df353ebcb441f25b9d66bef3cadcdf7af1b7c5d50325a932a",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/train8_film_regularized071.py",
+      "sha256": "82056a1411db4f97510bcf80265c54436ab30c1a8589218c7e5ef0b85f7bde0a",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/train8_motion_coverage067.py",
+      "sha256": "d587dcf5183ab9bfd7c563730d562692d13f9d638b99e4a242075ac3eafe1018",
+      "included": true
+    },
+    {
+      "path": "course/clfa_direction_sft_v1/training.py",
+      "sha256": "581d8f08220f4a7b38d55bf152032b14dd2d7e7e721e0189b09bca044d6e85bc",
+      "included": true
+    },
+    {
+      "path": "course/diffusion_sft_v1/lora.py",
+      "sha256": "d19d9255728842ac9d0e2fa41ed6c5f5b3c8784b9940a304b86072563182ed92",
+      "included": true
+    },
+    {
+      "path": "course/diffusion_sft_v1/resource.py",
+      "sha256": "16cd01a2d3e90f3b86d13effd9f30c42159f36d10680ed1d232883c063d32be2",
+      "included": true
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_aligned_preparation002/B01/crop_mapping.npz",
+      "sha256": "136f24c073b4ad1093a97c889d49248cc923d7ac280d40071b43208ff684ca7e",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_aligned_preparation002/B01/official_crop_RGB256.png",
+      "sha256": "515130e5cd1621a3519e8148904d9a1d64c962f11682c5c9a4dbf8273764940b",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_aligned_preparation002/B01/official_crop_RGB512.png",
+      "sha256": "a61b666cfa5ee16a9911462d42b7d6cefacc0032c2c4923b8ce511017595046a",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_aligned_preparation002/B01/original_RGB512.png",
+      "sha256": "457aa999f92a9931de9777c4f3a9e91f4440cdfe308af435f852766c7d6e51fb",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_001/Xprime.png",
+      "sha256": "0e19b1efd230621974c9851694c817098e8f7ded8606d1e48767e33c11fcf9b8",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_001/receipt.json",
+      "sha256": "e493ee3061a8375886a22ef3ade896af67f6f8f03251479b37903ee538e36538",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_003/Xprime.png",
+      "sha256": "b691be9dbf9e743f96db3e89384a4c116635994ac2a0fac9a1e0903a6d3aa7eb",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_003/receipt.json",
+      "sha256": "035b780a9dc77717a1adc2c186af2fe752f2a7bc69c2508d1e859a856fcab61a",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_005/Xprime.png",
+      "sha256": "d10e4a01bfea02d0fe4e89588d9e8e030fb30827d4b9ae099591f8aa2bd5ba3a",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_005/receipt.json",
+      "sha256": "399b8b06ce86d9ac5fc7c9cd9558507014d6ca31c4acd8da3bd7b487af0cb8dd",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_019/Xprime.png",
+      "sha256": "0299036c9a2eaec511bf55f8e435b64cd8bb314b5b0ab6e0c7972b09b324d480",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_019/receipt.json",
+      "sha256": "296f5063993f937026394e8349dba75aaba72ebda26956d8c43da6743d689963",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_025/Xprime.png",
+      "sha256": "fca2b6a3eaf41f20068d396d5b7b60e5b873186301504232de70066bcd4ddba7",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_025/receipt.json",
+      "sha256": "b312a4e9bb21091170d3302c483b94d962a250601f285b865cc9872cb1dcf854",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_027/Xprime.png",
+      "sha256": "3b9628c533f099289dcf3d01cab8a60939b43ae8c0ade07828ce2225f3601b92",
+      "included": false
+    },
+    {
+      "path": "outputs/course/bcanvas_motion_v1/lp_official_pool32_run001/LP32_027/receipt.json",
+      "sha256": "4c9f8af07a4ff60857386071450eda81dee338a95ee0a574a3c1ecc318dfff87",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP003005_film_capacity058_plan001/plan.json",
+      "sha256": "866bbc44a3ff3cd1da7af2334ddb6ccbd3e8564ff45adc9a594a2328dcb403ab",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_LPspatial_condition006_extract001/B_template.npz",
+      "sha256": "7ff8092fbb0a9e1aa5d2ed5892d6666a10aaaa1b12b731850aa041620baa9a0d",
+      "included": true
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_LPspatial_condition006_extract001/LP32_003_condition.npz",
+      "sha256": "8f264b67dd18a70f4eeb98e6b53bb8ef937c3bb380025d57b7f328ac7f237f3f",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_LPspatial_condition006_extract001/LP32_003_receipt.json",
+      "sha256": "0b5baeec5f7a3b25536c54f3cbc2de0b079321b3aec3bdaeae5831b4d4e34a36",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_LPspatial_condition006_extract001/LP32_005_condition.npz",
+      "sha256": "6744045d02361005fb0e1586c1881e8d66b5c066c9c63d3e67cb753df833a9d9",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_LPspatial_condition006_extract001/LP32_005_receipt.json",
+      "sha256": "506bd9e58c6a6d85c9d45d0860e8303f1d25d6dd9eb05936ae69bee815a64f27",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/LP32_001_motion_delta.npz",
+      "sha256": "86ac4bbbf603074b5aa37e256d83c6fde301119f03c9a3fd4bd33d72b27177f9",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/LP32_003_motion_delta.npz",
+      "sha256": "115a9403a6b7355989a87b5c7e5cb4c1379c26a38e04063d5afcd933c72d9e2b",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/LP32_005_motion_delta.npz",
+      "sha256": "8a2c7846b353194f45b39e32203d2f605aed8440e34d1665b519f4614515ac61",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/LP32_019_motion_delta.npz",
+      "sha256": "92cd55f7ebe0fc85707c989f7dbb5aafad639bfb39b13c1086d87f7d6f4f18d4",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/LP32_025_motion_delta.npz",
+      "sha256": "6ccf76e3622d621edf5b8f3d87e53cba11e913cc54c9f686fa02ea26287b981d",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/LP32_027_motion_delta.npz",
+      "sha256": "d9f5f96cb95d3275f50a6e9fcbce54a1fb10d784f5ad9f509bd375cac5f89f80",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/LPX128_023_motion_delta.npz",
+      "sha256": "ec3e3ee535d9b03211a396961a8db865ca75a59a35a7a28d24312c684d052fbf",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/LPX128_027_motion_delta.npz",
+      "sha256": "ed901c82193c1b1b06a04dc6a2e7d517ee1615395011ebbe47d96f0a098e52b0",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/manifest.json",
+      "sha256": "8b3b50461d80c509f233eaaf35bde10ab1add7d524ed65aa0d2e110393521210",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/normalization.npz",
+      "sha256": "bf80282e3cfe525fb11dbeff3bdc54a53b4306b89116200c130278efb089e167",
+      "included": true
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film031_run001/terminal_report.json",
+      "sha256": "ad0e515bbf7c9c595baf562afa0107634351d6deedfe435de1c39e0b6e13a0bc",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_delta_film032_plan001/plan.json",
+      "sha256": "848627ce9341936d40859e586cf650b73c7b45821929f96a94e187a8516eae68",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_region_sft025_plan001/plan.json",
+      "sha256": "693315a0933d0004a495d31ea4fe92ffd57a39daff8fba6729cf385e2ce29aa7",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_shared_qB_pair_main016_train001/terminal_report.json",
+      "sha256": "60eeb889b114e14a8f878182bc53ed46126867e1ba8a3c86a6df48b5a637854c",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_spatial_train_metadata_readiness018_CPU001/manifest.json",
+      "sha256": "1e3e1328e948ef798a709513880995f26c64324d0e15f97994245e8a85e87c80",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_standard_sft020_plan001/plan.json",
+      "sha256": "cc7050090ee56a5379c19999a9ca8263613edcd128400e741af6ac6d799ff4ed",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_assembly001/formal_teacher_manifest.json",
+      "sha256": "f42df222bb8f2312709250ffe76f522c45afa8dea3fbd9eba67d7202306cae86",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_001/mask_overlay.png",
+      "sha256": "d54b9cb5213b57672599b5ae5ae853fe26519eca119453cf5b9ad19188cbac36",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_001/regions.npz",
+      "sha256": "9a805a15ad9f74f6f4debd6fbfdf9c7cb34a1f44d78cc298c0efaa42e1af4b1a",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_003/mask_overlay.png",
+      "sha256": "5d4bc0b5699b1405cd05398d413162472dac269f246cd979426dd309ac759f4c",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_003/regions.npz",
+      "sha256": "29ad8039c2a0f89c3b407554d17b8999615fdf44908a127bd1508edf1f3ba2ef",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_005/mask_overlay.png",
+      "sha256": "b0f1c3183ccbc765c0fa5116b3562b880354c98fbfa96ae172b502e911cc8d17",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_005/regions.npz",
+      "sha256": "adec37893c766fcac860b2bbc2b222fe4e629894347c8f933dfb67b1f5820055",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_019/mask_overlay.png",
+      "sha256": "43397614fe1fa89fbfcd1779e2fc9776740733991fbe2c1e2c4b8c862297606e",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_019/regions.npz",
+      "sha256": "467ddea3cf0daad2a2ae060fb10c59493e9fbb4baa7f4f0d14bb4bffbf3c2f57",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_025/mask_overlay.png",
+      "sha256": "ec92470f9e06b6ce8067c29334d5695022b4359b45bf9cde31b466cec3c38fb7",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_025/regions.npz",
+      "sha256": "5998b2dbf057b9ff18d5785722a8cb4f0fb2a557a4a8a022b9d5f0ac4bf57d87",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_027/mask_overlay.png",
+      "sha256": "4db5c0fcaf63f9292947ac17c5cb3bf08754a10b0d18351a07b38f86fd059678",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LP32_027/regions.npz",
+      "sha256": "7c54a687922eb912d4127aac3711f73a81636ee1149adfa2b50cfaf897318dd1",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LPX128_023/mask_overlay.png",
+      "sha256": "7dedd13f4b031eaab523b20b8eb93f5957ffe4b68291effbe92101a57bf21f16",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LPX128_023/regions.npz",
+      "sha256": "829b579cf7bac9ae9b7112f8fc4e296c27d57cc4c115151f0e05bd3f76739970",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LPX128_027/mask_overlay.png",
+      "sha256": "303f8e536b942e8ce3af612b5112a68feac9b88fc07646dbc7c7276b53242686",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/LPX128_027/regions.npz",
+      "sha256": "21fc18669eaf356191b2758ebdd69b9ae78562c0e56e5aa3b133bbec1915e6ef",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/manifest.json",
+      "sha256": "a69f173898806e1a4aea3229d3e3ddea2c69611e1500a5c9599627cc300afc8e",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/root_spatial_review001/region_exclusions.json",
+      "sha256": "89be15ddf034c2b36c7e440634330410a36be627eae3f4f43a3c16249d0f6c58",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_teacher_regions024_run001/terminal_report.json",
+      "sha256": "79328f62f465e259a11db9319b61a1026139cbce25c3efef6bb2ebd5cbcef209",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LP32_001_condition.npz",
+      "sha256": "2d7a76ee8ea3931dfde9a1638062173bac0e69971a8ab3e89fff105277166c70",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LP32_001_receipt.json",
+      "sha256": "46d32e79d7e3b9a7c345e07e2203dfb3d3f911850bf5687520b046ab7c6bf897",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LP32_019_condition.npz",
+      "sha256": "3e4ce0f50062f3d393d6d04c1093bedd89905859543bcd25c2eb56f19b8c42b1",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LP32_019_receipt.json",
+      "sha256": "e0990804a61565331beddf42303859559d542a10872d26d1ae3877a5e1c4234c",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LP32_025_condition.npz",
+      "sha256": "242ee793a11c974b31e869f796cbee8f156b28389ff300ffc16e2a4cdf7c8ea8",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LP32_025_receipt.json",
+      "sha256": "490a4d9bc8445aaa506a7fe7dd8d01b388de2bb7fe1f26eb9094f71f47662fd6",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LP32_027_condition.npz",
+      "sha256": "c8f84816fc6adac49d80570bb9151548aec0d5012719b206be27adb04a072399",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LP32_027_receipt.json",
+      "sha256": "91b23db358a20480079157b5c5649ce08e2536ccb1bd443e118f14ca51a2d5e3",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LPX128_023_condition.npz",
+      "sha256": "6c8cf120e06afd74e31da551f1cb266555a90fa3139ba8d3487252806ae960d9",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LPX128_023_receipt.json",
+      "sha256": "ce06aa8c21b79c5bc2ff452033d53958add321ccead30885ee09af28f74ce5ba",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LPX128_027_condition.npz",
+      "sha256": "77bc19e0bebfaecc5ba1393b1101da6925269ccd10794c7535ba78aeae4a9d8c",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/LPX128_027_receipt.json",
+      "sha256": "1def4a975dcd1e8777e06c3122ed3ed2fb55d660bf57abcc1a69b14fbae2f863",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/manifest.json",
+      "sha256": "6c2712d0adc75446839309b95c05f5d84ba600cfece92b4cced2b42cc3685389",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP66_train66_spatial_extract019_run001/terminal_report.json",
+      "sha256": "14b4fcae19a1d19562f6b7190a4106c8d1914b0219c1491673e73e7f9e027c59",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP8_motion_coverage067_plan002/plan.json",
+      "sha256": "347b551f6ac44ffda25008eb5cb897fcca69f9940226f881078d54529ae16094",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/LP8_motion_coverage067_train001/terminal_report.json",
+      "sha256": "778b59a8726d710119613d58cc6160dbe4d0896722207822d756ab3034ec71ef",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/native_protocol_LP66_finite_SFT001/prepared_cache_manifest.json",
+      "sha256": "2b6078dbb079c65cb1374178cd6a6f6d8dc90846cbbdf03129fe50c56616d5ea",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/native_protocol_LP66_finite_SFT001/prepared_teacher_cache.pt",
+      "sha256": "9efe781a0bce3678f9b14269abe09e33fc827111ac4f14c3e6aaeb2a9a169322",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/native_protocol_LP66_finite_SFT001/runtime/B_457aa999f92a/conditioning.pt",
+      "sha256": "69697fa5bb071c4feb9b003d6da7bfd104578b0871bc41af3c6f6783a726a942",
+      "included": true
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/native_protocol_LP66_finite_SFT001/runtime/B_457aa999f92a/mask.png",
+      "sha256": "eb638333ab5cff8e376559e5b6a48a16328848d3d439e393e84aefae988c06c2",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/native_protocol_LP66_finite_SFT001/runtime/B_457aa999f92a/receipt.json",
+      "sha256": "8c4b3ba04f8febc9902d1b3d544b71dd470400937e8564f369cf45453235bd62",
+      "included": true
+    },
+    {
+      "path": "outputs/course/clfa_direction_sft_v1/native_protocol_LP66_train_plan001/plan.json",
+      "sha256": "5477e5c1c1165c2eba4199b8fa4e3b684572423942a7a4e905f202b5bc56898a",
+      "included": true
+    },
+    {
+      "path": "outputs/course/clfa_direction_v1/LP128_pureLP_run001/LPX128_023/Xprime.png",
+      "sha256": "360ee9fc55abf366a52b4ec10964b6b3006caa212e14534dd569e3f11b982160",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_v1/LP128_pureLP_run001/LPX128_023/receipt.json",
+      "sha256": "c21525d2b2eb6122b234a111d032f1c0da85f397e5eaf543db374a7dc5f67ad9",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_v1/LP128_pureLP_run001/LPX128_027/Xprime.png",
+      "sha256": "343f8911af0976ece1b82563bab733f716aa6d124ab2220edddcd5e9bb4727ce",
+      "included": false
+    },
+    {
+      "path": "outputs/course/clfa_direction_v1/LP128_pureLP_run001/LPX128_027/receipt.json",
+      "sha256": "db10b30400a7a1b020ea7baeee42888f446dca0588cf611f37a81fd07dbc980a",
+      "included": false
+    },
+    {
+      "path": "third_party/Face-Anonymization/assets/target_images/syn_tar_7_male.png",
+      "sha256": "457aa999f92a9931de9777c4f3a9e91f4440cdfe308af435f852766c7d6e51fb",
+      "included": false
+    },
+    {
+      "path": "third_party/Face-Anonymization/ldm/models/diffusion/ddim.py",
+      "sha256": "264d8280a541cc26895f1e577632bfa016b1c98431816752e6d21f02a8c3b8e7",
+      "included": false
+    },
+    {
+      "path": "third_party/Face-Anonymization/ldm/modules/diffusionmodules/openaimodel.py",
+      "sha256": "c9fdf124dbbb32076846c0f47efd3fa1b9f0aa3db0d7c2514490758122e1ba59",
+      "included": false
+    },
+    {
+      "path": "tmp/existing66_teacher8_CANDIDATES_ONLY001.json",
+      "sha256": "d03ca052263db9d4b9790a6cf4f169800562656dfe3ec8a2892f907fa8c8e4cd",
+      "included": false
+    },
+    {
+      "path": "tmp/root_existing66_teacher8_actual_review001.json",
+      "sha256": "783904cf55a022ce69a426cbf4fb9a7c1585bfc3f64e2eed23a86c6a027a06c7",
+      "included": false
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.env
+.env.*
+.venv/
+.envs/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Cache
+.cache/
+
+# Third-party source code
+third_party/
+
+# Datasets
+data/
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+
+# Runtime outputs
+outputs/
+results/
+logs/
+*.log
+
+# Temporary files
+*.partial
+*.tmp
+*.zip
+*.tar
+*.tar.gz
+
+# Operating system
+.DS_Store
+Thumbs.db

@@ -1,0 +1,835 @@
+[
+  {
+    "name": "Face-Anonymization",
+    "repository": "parham1998/Face-Anonymization",
+    "commit": "288509b688377e5140e0b14b13c3ce5a578b7a95",
+    "archive_url": "https://codeload.github.com/parham1998/Face-Anonymization/zip/288509b688377e5140e0b14b13c3ce5a578b7a95",
+    "files": [
+      {
+        "relative": "align.py",
+        "bytes": 9160,
+        "sha256": "30cb6c79edbb8da645c15c90463991b71c5ba5f9975f500db959bc40ff7ca2ef"
+      },
+      {
+        "relative": "assets/face_recognition_models/facenet.py",
+        "bytes": 9549,
+        "sha256": "cf97f436739c8dd9689fc7879fcd947a052a2c3a809ad40c1e195a41c6a0dd2f"
+      },
+      {
+        "relative": "clip/__init__.py",
+        "bytes": 20,
+        "sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8"
+      },
+      {
+        "relative": "clip/bpe_simple_vocab_16e6.txt.gz",
+        "bytes": 1356917,
+        "sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+      },
+      {
+        "relative": "clip/clip.py",
+        "bytes": 8839,
+        "sha256": "8c91faa87a509077172d03af7072bb1520327c2157021a0ffcd481973d83d245"
+      },
+      {
+        "relative": "clip/model.py",
+        "bytes": 17214,
+        "sha256": "3883290bf267deee719091f6454bf1edc3b97569c580b4dda7a8864f6b619040"
+      },
+      {
+        "relative": "clip/simple_tokenizer.py",
+        "bytes": 4632,
+        "sha256": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad"
+      },
+      {
+        "relative": "configs/stable-diffusion/intel/v2-inference-bf16.yaml",
+        "bytes": 1885,
+        "sha256": "4e13b22892050214eaed5f60a05801cfa7e1d19999dc25fc9674f92fd81a3a1a"
+      },
+      {
+        "relative": "configs/stable-diffusion/intel/v2-inference-fp32.yaml",
+        "bytes": 1862,
+        "sha256": "e95e4f7880cfa1c2348b8ef06f06f721e7093d960c0cb29640f9e79a3c10d490"
+      },
+      {
+        "relative": "configs/stable-diffusion/intel/v2-inference-v-bf16.yaml",
+        "bytes": 1911,
+        "sha256": "a70be201e656286156bac0ba28aa98f7dd34c75d86e9aaf98b370017fc2a5098"
+      },
+      {
+        "relative": "configs/stable-diffusion/intel/v2-inference-v-fp32.yaml",
+        "bytes": 1888,
+        "sha256": "dd34ca4116ae04b57dece2f0e5e6b8a260e1c78f5cd3ee9f1d160ba58e4e5ee0"
+      },
+      {
+        "relative": "configs/stable-diffusion/v2-inference-v.yaml",
+        "bytes": 1815,
+        "sha256": "72b092aadfe146f5d3f395a720c0aa3b2354b2095e3f10dc18f0e9716d286dcb"
+      },
+      {
+        "relative": "configs/stable-diffusion/v2-inference.yaml",
+        "bytes": 1789,
+        "sha256": "ec4094bd36ef558cd9d52c9985471ac91d2c0c5bd071717411a4ccd5adf4f311"
+      },
+      {
+        "relative": "configs/stable-diffusion/v2-inpainting-inference.yaml",
+        "bytes": 4450,
+        "sha256": "821a51ee6a8f3a62e7f2002557fcb4f4ae97a2ab3cb3fb85942897d536fa8b2c"
+      },
+      {
+        "relative": "configs/stable-diffusion/v2-midas-inference.yaml",
+        "bytes": 1869,
+        "sha256": "9ae24cc6010bbd6029c87e7c012e385747022e6ce4288ffa9016f81d59d3d376"
+      },
+      {
+        "relative": "configs/stable-diffusion/x4-upscaling.yaml",
+        "bytes": 2251,
+        "sha256": "5c2b34106205408262ba7514bbd1be6cbc5adf977d380f8fe017a975aef18fe8"
+      },
+      {
+        "relative": "criteria/attr_loss.py",
+        "bytes": 4682,
+        "sha256": "a6980a4b7fea7be91bd9982e5267e59d610cce6d9bd0a7102f62e36f73d7d772"
+      },
+      {
+        "relative": "dataset.py",
+        "bytes": 1586,
+        "sha256": "5a07cceebaa794f34fa9ffe8b79d1e52bf4c38cc824f1c544aa494c86eeaea3f"
+      },
+      {
+        "relative": "FaceParsing/interface.py",
+        "bytes": 716,
+        "sha256": "dd8a04f6659fc1f2224a424eb6e43d80bd66d8c9b5762f420e4bd1823fb553fa"
+      },
+      {
+        "relative": "FaceParsing/networks/__init__.py",
+        "bytes": 1579,
+        "sha256": "0cd3f4aa0bbcd35b07b9efa9665390aa35edda602ff424835d566d393940a270"
+      },
+      {
+        "relative": "FaceParsing/networks/ce2p.py",
+        "bytes": 11735,
+        "sha256": "aca321a85661a946939ed1767f5a7508661c9a9549bf3382426422681594bfeb"
+      },
+      {
+        "relative": "FaceParsing/networks/dabnet.py",
+        "bytes": 5803,
+        "sha256": "7e18cce383185fc29ab4aa08ee3bd29a30b58ed710c0a3e11aed5ba6ef04d449"
+      },
+      {
+        "relative": "FaceParsing/networks/danet.py",
+        "bytes": 11291,
+        "sha256": "96ffa3845e5e51eb4fa14012709984a6dadbe41d79deb8f26e22d5a36e1d4ea7"
+      },
+      {
+        "relative": "FaceParsing/networks/dfanet.py",
+        "bytes": 8834,
+        "sha256": "d1853f3e2f832377fd7faf3d5cf5aefe6f24063801784563310bb8763a369196"
+      },
+      {
+        "relative": "FaceParsing/networks/ehanet.py",
+        "bytes": 11686,
+        "sha256": "f0bb9b7328926c2dac8f8cdb362b1b8b12cba099a3f8af53203211c5a7aa4cef"
+      },
+      {
+        "relative": "FaceParsing/networks/parsenet.py",
+        "bytes": 10415,
+        "sha256": "450a43867863d0ead01578c0056ed6c9e3545a3536d0f291f227b3f03ecf76b0"
+      },
+      {
+        "relative": "FaceParsing/networks/parsenet18.py",
+        "bytes": 11932,
+        "sha256": "036028de6b4a2fa74e2cf4a576e8bf6c5bc39394f27bd877b297b3ac52f85978"
+      },
+      {
+        "relative": "FaceParsing/networks/parsenet50.py",
+        "bytes": 10688,
+        "sha256": "cca396f7cbdfefe2855ab76f668ade75639e0f91b20085c4c3712f2df13a98a8"
+      },
+      {
+        "relative": "FaceParsing/networks/unet.py",
+        "bytes": 3885,
+        "sha256": "917db54bbbd1ef190e6283d491bed9cd2abadf3e391c31a28b4b05cf17e4db02"
+      },
+      {
+        "relative": "ldm/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "ldm/data/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "ldm/data/util.py",
+        "bytes": 629,
+        "sha256": "87a5a7862643b8f859e9b765a72f386be1409340c10a357d28b7b171f9828e39"
+      },
+      {
+        "relative": "ldm/models/autoencoder.py",
+        "bytes": 8560,
+        "sha256": "5bc707f121192bf2dfcb19d8e643a23997819527552f40ca3584c07324cc7e00"
+      },
+      {
+        "relative": "ldm/models/diffusion/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "ldm/models/diffusion/ddim.py",
+        "bytes": 19543,
+        "sha256": "264d8280a541cc26895f1e577632bfa016b1c98431816752e6d21f02a8c3b8e7"
+      },
+      {
+        "relative": "ldm/models/diffusion/ddpm.py",
+        "bytes": 85030,
+        "sha256": "3ad59f83a0ac04b85a10236672e5817211079b6000d6ffd570f23eae16d09445"
+      },
+      {
+        "relative": "ldm/models/diffusion/dpm_solver/__init__.py",
+        "bytes": 37,
+        "sha256": "33e39ae0193029a8d571324e44613ec2fdab6552397615e8e4deb6a334183a9b"
+      },
+      {
+        "relative": "ldm/models/diffusion/dpm_solver/dpm_solver.py",
+        "bytes": 65969,
+        "sha256": "000c2bc0d23662f4018bf35144a899c734e4278415a4954d7f479906c00ceaf3"
+      },
+      {
+        "relative": "ldm/models/diffusion/dpm_solver/sampler.py",
+        "bytes": 3030,
+        "sha256": "42582f747965ef335b3fd2fbc7ba8e462e46d649b1db5ad5acb53c8449ff97c2"
+      },
+      {
+        "relative": "ldm/models/diffusion/plms.py",
+        "bytes": 12967,
+        "sha256": "6846c7a33359ba7bce4219ca8b7bfacdd3ba80c6cc592e1de42d64dc89c23bac"
+      },
+      {
+        "relative": "ldm/models/diffusion/sampling_util.py",
+        "bytes": 753,
+        "sha256": "9f49137656c2a4029fb61eb6b90eddb77676fabbc7cc744d534dad04648730f2"
+      },
+      {
+        "relative": "ldm/modules/attention.py",
+        "bytes": 11806,
+        "sha256": "1771cc4f4e63f15de02ba4557d7f87e3109a8685cff6505c111d5d5a02486bd5"
+      },
+      {
+        "relative": "ldm/modules/diffusionmodules/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "ldm/modules/diffusionmodules/model.py",
+        "bytes": 34384,
+        "sha256": "d423172d8e0101bca66e26febb9be8e684e4c48caf3505280fb65df01ba928fc"
+      },
+      {
+        "relative": "ldm/modules/diffusionmodules/openaimodel.py",
+        "bytes": 30449,
+        "sha256": "c9fdf124dbbb32076846c0f47efd3fa1b9f0aa3db0d7c2514490758122e1ba59"
+      },
+      {
+        "relative": "ldm/modules/diffusionmodules/upscaling.py",
+        "bytes": 3424,
+        "sha256": "be4ba3aa1c01073d9e7cb9ec0764dd8cb434f072bddd501c527d8e3032aea5ee"
+      },
+      {
+        "relative": "ldm/modules/diffusionmodules/util.py",
+        "bytes": 9868,
+        "sha256": "0909fcf40fa29ca5ee237eca37d2188e485dfa5c9fbe3cabc888d9ce71d1c008"
+      },
+      {
+        "relative": "ldm/modules/distributions/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "ldm/modules/distributions/distributions.py",
+        "bytes": 2970,
+        "sha256": "a304b343529b915c8d7191f696adcb7bbdd539ea9b9eed30ef0bad6d9565ee28"
+      },
+      {
+        "relative": "ldm/modules/ema.py",
+        "bytes": 3110,
+        "sha256": "cc389d4353c8ee790199093bddf70ab2ffb03d8587028940d35974fc6351f2eb"
+      },
+      {
+        "relative": "ldm/modules/encoders/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "ldm/modules/encoders/modules.py",
+        "bytes": 7611,
+        "sha256": "86dbb906b1cd91410c7bffc6fcbffbb8e1e1784fd52a29ebb12c3be23cfd0593"
+      },
+      {
+        "relative": "ldm/modules/image_degradation/__init__.py",
+        "bytes": 208,
+        "sha256": "ae046f3b956e9aedba1096ac76946980edebb805504bf611b505ca411528b26f"
+      },
+      {
+        "relative": "ldm/modules/image_degradation/bsrgan.py",
+        "bytes": 25198,
+        "sha256": "57e940e89a21ddba9f1e0c12ddd34c0c0811320f594eb7cf2910d1d7b049a955"
+      },
+      {
+        "relative": "ldm/modules/image_degradation/bsrgan_light.py",
+        "bytes": 22341,
+        "sha256": "e38817039fd46f89cee6c85173422012b470478945da97893774af0ba5a78acf"
+      },
+      {
+        "relative": "ldm/modules/image_degradation/utils_image.py",
+        "bytes": 29024,
+        "sha256": "e7deb515ef7c1f2bf80d28485eeeb0c4e2b8767fa5f68309c7c83ec752fa512b"
+      },
+      {
+        "relative": "ldm/modules/midas/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "ldm/modules/midas/api.py",
+        "bytes": 5338,
+        "sha256": "4ca6bb9fb08f4fedba5acc68a5d13c2a85b1f74a2c960d9c7a9d99db8458e765"
+      },
+      {
+        "relative": "ldm/modules/midas/midas/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "ldm/modules/midas/midas/base_model.py",
+        "bytes": 367,
+        "sha256": "a50dc79482afbcd023a3c401d17d21e5f8b5c0c51c9060ef849a75bd1816496b"
+      },
+      {
+        "relative": "ldm/modules/midas/midas/blocks.py",
+        "bytes": 9242,
+        "sha256": "1b1b9051b18c7781db4f582e4c3e7796b51ed7daf17e56c125ea4b5da269b332"
+      },
+      {
+        "relative": "ldm/modules/midas/midas/dpt_depth.py",
+        "bytes": 3154,
+        "sha256": "a90a789b052f9672c1dbe5106c2671802f9a085e11488467844fae7f1b7d6c3a"
+      },
+      {
+        "relative": "ldm/modules/midas/midas/midas_net.py",
+        "bytes": 2709,
+        "sha256": "04483f4377e930b341483a27e6a58410c683c686a177776458d24e35deec3b98"
+      },
+      {
+        "relative": "ldm/modules/midas/midas/midas_net_custom.py",
+        "bytes": 5207,
+        "sha256": "0c3aa730942911186085acf4b1540853444f1c0575b971680101e8667ca7b6cb"
+      },
+      {
+        "relative": "ldm/modules/midas/midas/transforms.py",
+        "bytes": 7869,
+        "sha256": "ab3d20b77065606332e6a9bac96a44f60f22923a7848d62b57b5690959a9883d"
+      },
+      {
+        "relative": "ldm/modules/midas/midas/vit.py",
+        "bytes": 14625,
+        "sha256": "cfbdc4709082b9cff3fbcb8fc04d60458e0e185afbe35f3f62cdcbbce83420bc"
+      },
+      {
+        "relative": "ldm/modules/midas/utils.py",
+        "bytes": 4582,
+        "sha256": "19cf2fdfdba7bb6ad83d44571c01a31c8d973f84bc7aee9fdf53ae3acc68db08"
+      },
+      {
+        "relative": "ldm/util.py",
+        "bytes": 7227,
+        "sha256": "d623390b8963fb4facfa57c405571287cad65d053d7f9917d072d5a1c78484e1"
+      },
+      {
+        "relative": "main.py",
+        "bytes": 3945,
+        "sha256": "ea46414ab4d35de3d302bdcda67716b04a7c1fec57b58833422499b56c17b506"
+      },
+      {
+        "relative": "optimization.py",
+        "bytes": 7284,
+        "sha256": "48ee5f8f30b448a612948f87fde4b8d9b1a3f3933ab9cf758f50660f0f323044"
+      },
+      {
+        "relative": "re_id.py",
+        "bytes": 2949,
+        "sha256": "e5f3b25d7e6668fe9521381dc0e4e4c2d62a921e393bf76da8d57e08f1fdb0fe"
+      },
+      {
+        "relative": "README.md",
+        "bytes": 3840,
+        "sha256": "9a4a7a465c7dc1b3fc81b09410cb4f0a7dfe58b4841bea7c4922c5861682c5b3"
+      },
+      {
+        "relative": "requirements.txt",
+        "bytes": 457,
+        "sha256": "9eb87fdabe829e708cb5a596b90556c6c037d910a6dd67a84805503e51dc3e53"
+      },
+      {
+        "relative": "utils.py",
+        "bytes": 2470,
+        "sha256": "0794c164e48156d1e5973fa6f779717fe400fdc6e77e433ff180ed9abe66320d"
+      }
+    ],
+    "patch": "patches/face_diffusion_compatibility.patch"
+  },
+  {
+    "name": "LivePortrait",
+    "repository": "KlingAIResearch/LivePortrait",
+    "commit": "9b294b3d0536135442ea73cb01e6cb3ca7029dd3",
+    "archive_url": "https://codeload.github.com/KlingAIResearch/LivePortrait/zip/9b294b3d0536135442ea73cb01e6cb3ca7029dd3",
+    "files": [
+      {
+        "relative": "src/config/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "src/config/argument_config.py",
+        "bytes": 4969,
+        "sha256": "d3b536c8c9d365a9351afa28f04945eff368ace197b0f1b22b2f37b9ec07b80a"
+      },
+      {
+        "relative": "src/config/base_config.py",
+        "bytes": 802,
+        "sha256": "7a6e7f0a8fdc39182cdb29624dd294ad8b79191bb8e08d2d628d11903de4295c"
+      },
+      {
+        "relative": "src/config/crop_config.py",
+        "bytes": 1703,
+        "sha256": "b3feb965eaa0dceb13981709b0baa3474b31f2ffbb4b573e841b668ca6c6fb50"
+      },
+      {
+        "relative": "src/config/inference_config.py",
+        "bytes": 4433,
+        "sha256": "ac4e6eaa6cc00569cf23dbb7d831e4a991ed77225f96f9ae9041f78afc711315"
+      },
+      {
+        "relative": "src/config/models.yaml",
+        "bytes": 1235,
+        "sha256": "da135e5d5104441675411caba2ededdf26606bfa8a511a2504018d2d149512c4"
+      },
+      {
+        "relative": "src/gradio_pipeline.py",
+        "bytes": 34343,
+        "sha256": "175098914dd3a4416e55e68096f9fdbca007f7c0389e2e771e53a1f0d40eceed"
+      },
+      {
+        "relative": "src/live_portrait_pipeline.py",
+        "bytes": 31901,
+        "sha256": "e8dc71e0803802f802bce947dac53217b54d49319679e0e2bb3302079e92ee07"
+      },
+      {
+        "relative": "src/live_portrait_pipeline_animal.py",
+        "bytes": 11324,
+        "sha256": "9ce91f2cee3324a4f1499dae3d7b762f1286034fa703530fb9543006a5f14d04"
+      },
+      {
+        "relative": "src/live_portrait_wrapper.py",
+        "bytes": 16270,
+        "sha256": "d6eb64875ad76a7067758a995d6ba9d664dc374f63bccf3aedfe47c134607542"
+      },
+      {
+        "relative": "src/modules/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "src/modules/appearance_feature_extractor.py",
+        "bytes": 1974,
+        "sha256": "106131d0f20036d9418167911c63eddfd901552c9942d8c55c92afc6e41bc7c1"
+      },
+      {
+        "relative": "src/modules/convnextv2.py",
+        "bytes": 5126,
+        "sha256": "477a1c0005d6d126ed29dee8cba387a7993050f67d0ac88a80381ac7a879c4c3"
+      },
+      {
+        "relative": "src/modules/dense_motion.py",
+        "bytes": 5547,
+        "sha256": "941cef6bf200a600c0e58e0a8e119eecfb1224e02b1fdc80e871817db28f427f"
+      },
+      {
+        "relative": "src/modules/motion_extractor.py",
+        "bytes": 1083,
+        "sha256": "9c2397ce43c81bd38377dfb539765bb51f3999c58b72c61309724a5fc0fb66a0"
+      },
+      {
+        "relative": "src/modules/spade_generator.py",
+        "bytes": 2659,
+        "sha256": "2c8efda8979a0eb3f68c6fa0e1185e4360b42319c078d5420b5bb72255d7785a"
+      },
+      {
+        "relative": "src/modules/stitching_retargeting_network.py",
+        "bytes": 1501,
+        "sha256": "6c6c3f4114b66e4682181651e6e334385418eca6d278812e67f71cc380243106"
+      },
+      {
+        "relative": "src/modules/util.py",
+        "bytes": 15937,
+        "sha256": "15c209b3951ff7b739fb5b7c518711005dffb298e4afc2fbdeb49b528f9a177f"
+      },
+      {
+        "relative": "src/modules/warping_network.py",
+        "bytes": 2846,
+        "sha256": "0ed1c96263c58e0be8cae8a921a83ed777bcf561e67f060c5b1364e2b00b1f3f"
+      },
+      {
+        "relative": "src/utils/__init__.py",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "relative": "src/utils/animal_landmark_runner.py",
+        "bytes": 6104,
+        "sha256": "27044c884d9b55819fed0f1295e0af449b5db3c0626d8d85580787ea7461067e"
+      },
+      {
+        "relative": "src/utils/camera.py",
+        "bytes": 1809,
+        "sha256": "8f8f5c31d688c8a67b0497430fe0fa96b1d268fa446b9fd495cb923dc55eb003"
+      },
+      {
+        "relative": "src/utils/check_windows_port.py",
+        "bytes": 345,
+        "sha256": "cbbcb92f751327115058f66e9a7109dbcd7aa3042862318d8102f4a9eeab455a"
+      },
+      {
+        "relative": "src/utils/crop.py",
+        "bytes": 13758,
+        "sha256": "253379a34b7747fc6a8d8ec9bfdbdb15364354ed031b2181a4c8a4dce604b9e8"
+      },
+      {
+        "relative": "src/utils/cropper.py",
+        "bytes": 13021,
+        "sha256": "fdcad351e002cc0383d1a9972e2edfcc6a9edc5498f07a6c7dbac016f81ca1e4"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/__init__.py",
+        "bytes": 399,
+        "sha256": "f7ba13ba7e6f286d0e6debfa39cda7463e5b7b5b0bbeb5a6ee0a56d92a7489ae"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/app/__init__.py",
+        "bytes": 29,
+        "sha256": "411ead315ae5a6f583db42bd29aa01620fd30dfb96bdac6f5bc232ec450c5487"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/app/common.py",
+        "bytes": 1467,
+        "sha256": "eee1b5cf2f2de795b1dc65ddc01538d2befd41d5e46355affc5c50bb0d744a89"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/app/face_analysis.py",
+        "bytes": 4247,
+        "sha256": "1d309ba465ed4474e8d554c87e5d2fb570211f858a850b86f23fbbc8a16c1537"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/data/__init__.py",
+        "bytes": 67,
+        "sha256": "4bf390321b5c7b92686e7eb1e11e9727f9d0d28f8308eab70aee10e7573134a0"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/data/image.py",
+        "bytes": 731,
+        "sha256": "12049e6262d56c09ec9f159bbd3c80e427f2b0e29af847c7e7022fb074421c71"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/data/pickle_object.py",
+        "bytes": 415,
+        "sha256": "a48188b8c7587565167b2bff7b4c87917406e1df635c099e1283266aabd41797"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/data/rec_builder.py",
+        "bytes": 2511,
+        "sha256": "8f234b079925d1b98e36944a4f310cff13185018283e8830facc2fe53a35a305"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/model_zoo/__init__.py",
+        "bytes": 195,
+        "sha256": "970c548504bda8c9a9e54125c69f5a71679af9e78b7e32cf1726fae98fe3b9ae"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/model_zoo/arcface_onnx.py",
+        "bytes": 3111,
+        "sha256": "89041694a9c2ec9f84c506797a810b5dc95ab57f89407de541de62a6fea981a9"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/model_zoo/attribute.py",
+        "bytes": 3351,
+        "sha256": "90311f46c4315db31eb60cd52adc4e8819c35ccf5b814b04b3d0858f108861f7"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/model_zoo/inswapper.py",
+        "bytes": 5279,
+        "sha256": "121148be2af98e7dd0e21aba854e013ddc7f386cfec778e53f0eddae43f2d01f"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/model_zoo/landmark.py",
+        "bytes": 4198,
+        "sha256": "a1e3ba482fc53efe7f13ce8dc3b01e8de04b6b5150b9d3ec7d79e52a53e0438f"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/model_zoo/model_store.py",
+        "bytes": 3108,
+        "sha256": "8458abb6e2fbfe55204494a18a158714fac13cdb6de6bbb2cca9a659224f88fc"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/model_zoo/model_zoo.py",
+        "bytes": 3579,
+        "sha256": "45f2df863781e293482cab52c24007d85ce59e668a18a2e011b4cf39f1ed6dea"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/model_zoo/retinaface.py",
+        "bytes": 11110,
+        "sha256": "945597b54141a892419e0edfba464eb84fa2ec10ba800265c06ee274edc534ee"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/model_zoo/scrfd.py",
+        "bytes": 12852,
+        "sha256": "64b0b787e4c235ff80c1141614a77f2b2c24c90ba5b920f1bc91fde80cbef9f9"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/utils/__init__.py",
+        "bytes": 215,
+        "sha256": "eee7383c274d88e0719e17e1cc6481db9beb19062d7ac60df9bd3db3c04dbf64"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/utils/constant.py",
+        "bytes": 32,
+        "sha256": "80ff5522de01541547fde9a7a3c3de3f6972046b2e81cfac1d77e334c3394911"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/utils/download.py",
+        "bytes": 3360,
+        "sha256": "ba6f81bd7241394b7128a937df94e930e96021bf2342b55144f77c90e6d4cdba"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/utils/face_align.py",
+        "bytes": 3356,
+        "sha256": "a8b34ddd06716f5ca7e7501415cbd3789ccbce18db9e557b35e537695290d922"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/utils/filesystem.py",
+        "bytes": 4250,
+        "sha256": "fcf0aaefb77ac2201bedd6b8b3a2c2ec6eadf465d363a4ade680a2c9679bccb5"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/utils/storage.py",
+        "bytes": 1891,
+        "sha256": "788dbcec70283344419d82e48346656577e420ff3934c154c111e08c709f9866"
+      },
+      {
+        "relative": "src/utils/dependencies/insightface/utils/transform.py",
+        "bytes": 3379,
+        "sha256": "50a42236e1041d3c3788cb9b60ed3f018dca88de2d1253333cef0aa1ca86ef07"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/config_model/coco_transformer.py",
+        "bytes": 209,
+        "sha256": "1d165b74a1bd2e0d745fa8a1baec78eb98ef5227d9aaf84736016ad8f8d6d657"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/config_model/UniPose_SwinT.py",
+        "bytes": 2615,
+        "sha256": "37d60fd0cf80d2e940f79ff615dbf511e8119adecb411c286282cbfe413207ea"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/__init__.py",
+        "bytes": 688,
+        "sha256": "743ede690b46d678c06b946acddcb4055d2b1c39d44120096324cbbda8f3e075"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/registry.py",
+        "bytes": 1757,
+        "sha256": "3d0d7c2ffb64ad5c1da57201623b0a0baca865f55f8026216a3a930830ea5253"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/__init__.py",
+        "bytes": 542,
+        "sha256": "5cf3f906a77e59d6b44e793b9ef387c4d8dbf09ba3e15e507ac1f4c39f2d1602"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/attention.py",
+        "bytes": 20104,
+        "sha256": "2072c3f12b7bc7056cee65e4a0cd18f7950dbe2be94d5a2bf51e4f8c4268cfc7"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/backbone.py",
+        "bytes": 7577,
+        "sha256": "1b1a2649ff7a84e733fd02a6dc242490b69e7c5a0139db535fa7b8c349f0a57e"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/deformable_transformer.py",
+        "bytes": 55732,
+        "sha256": "5a0e6be2f073701e34b50f0c2c39fc2ae8dc5c184cda6532083f2332a6517c59"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/fuse_modules.py",
+        "bytes": 11325,
+        "sha256": "e661ea2c0265a5c381d7746107af244235fb63189897b157bc3b16fe3160ef14"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/mask_generate.py",
+        "bytes": 2001,
+        "sha256": "fb78e6d0d5a2015e439fb1bcf0003a30ce53b435c50b32edb0215c33016108b1"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/ops/functions/__init__.py",
+        "bytes": 598,
+        "sha256": "e1a39c1cf23562b11d696d81f95cf8bef368c48149b681d1eadc7f6d188edd3a"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/ops/functions/ms_deform_attn_func.py",
+        "bytes": 3298,
+        "sha256": "dd9906037ce7dc45b9ef6f39d4934bb4dddefc3e09049024496827714b6738bc"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/ops/modules/__init__.py",
+        "bytes": 584,
+        "sha256": "3a40cdcd146fc93c3f4ba9702924582f6502e5fcd1ceccf687e9d0e6ff2d7b5f"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/ops/modules/ms_deform_attn.py",
+        "bytes": 7551,
+        "sha256": "d05704403ec8678ff1309ee593675c928b0e21a68f06e34e5ae8ed86de50e3d5"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/ops/modules/ms_deform_attn_key_aware.py",
+        "bytes": 7061,
+        "sha256": "a6823d1550cd293394c4cdd7ed671d9bc8e854f6fa875063889d8b6b1df6f4dc"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/ops/setup.py",
+        "bytes": 2596,
+        "sha256": "135607e6a77e47d3db4ce72960c951bd76292cafa8ba93b5b76b1beb1003c8f2"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/ops/test.py",
+        "bytes": 4087,
+        "sha256": "6066519322d749265c9983117ba8b012b35b6fbd46505d5b7842751eeb706942"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/position_encoding.py",
+        "bytes": 6280,
+        "sha256": "fb4987dda97d335f8f9acfdde9fcb94583997f6b84a7ec77f947415b6ff3fc01"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/swin_transformer.py",
+        "bytes": 27309,
+        "sha256": "4830e97ea5fd0aebdbac9524205326bf5f99267d9c9d48d2486fc1cd68acb464"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/transformer_deformable.py",
+        "bytes": 27621,
+        "sha256": "e56cc798cdaa5b12f0aa147607d11583a2ba0ef6fcc2fca0754d1261883713a7"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/transformer_vanilla.py",
+        "bytes": 3463,
+        "sha256": "89ab19af6e525d714d8e311a2119bd08bd2f3b231db3e50ca940772a6783d08c"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/unipose.py",
+        "bytes": 26812,
+        "sha256": "91d44da1673eb109d8e86c675f2be856b225f2a47d7fa946d305c4a3f06041c5"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/models/UniPose/utils.py",
+        "bytes": 13897,
+        "sha256": "e02edb660358a38e27c71f8326e8c374c28684710334b9ecd0995083642b24e9"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/predefined_keypoints.py",
+        "bytes": 14843,
+        "sha256": "1818bf471f7656db701acea592c648ef07ad8d287628e47f48cabcba9044b1bc"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/transforms.py",
+        "bytes": 13961,
+        "sha256": "420caddeb33236f83ac2e96c838e423d265825eddae3f04a8fbf0b74dc15b233"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/util/addict.py",
+        "bytes": 4901,
+        "sha256": "49c39f72568033bba0c99a17396d871cbf60097b7f5cf7be8b96d32e263cb9f5"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/util/box_ops.py",
+        "bytes": 3925,
+        "sha256": "f32caff0ab02df06e7bba9de65566a0858c406d55efe80a8d0d4f2ed70bca814"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/util/config.py",
+        "bytes": 14218,
+        "sha256": "e616ce79ac7e3a1da94520254290f21b04f1412d423995660dd3725de0353ce0"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/util/keypoint_ops.py",
+        "bytes": 801,
+        "sha256": "b6b89168b3affa9ef46d2ecddb9779337acc385a3818b6ca5aa440e41cb60360"
+      },
+      {
+        "relative": "src/utils/dependencies/XPose/util/misc.py",
+        "bytes": 23272,
+        "sha256": "0239b9d47c97f0c868fb9cd9af53cdcbd8463be58879c812484a00f0ab6089c7"
+      },
+      {
+        "relative": "src/utils/face_analysis_diy.py",
+        "bytes": 3077,
+        "sha256": "6f581bd36078c04f08d40a24787143a238a13b6002a52cea6772ba85c254b126"
+      },
+      {
+        "relative": "src/utils/filter.py",
+        "bytes": 767,
+        "sha256": "3c456a1c461eebbbbb4b89686b867c80da7195fe351666287d5a9a995cc8df57"
+      },
+      {
+        "relative": "src/utils/helper.py",
+        "bytes": 6189,
+        "sha256": "711d0fe1ee8c52544ebd6e905050f68cf3a57f020331992f1ab0ff1ee77b418f"
+      },
+      {
+        "relative": "src/utils/human_landmark_runner.py",
+        "bytes": 2995,
+        "sha256": "63003520c9b4529ffb1b0869b6acc161800f67a759dc8172449b3e9ae6d3bce8"
+      },
+      {
+        "relative": "src/utils/io.py",
+        "bytes": 3195,
+        "sha256": "889b1780c2901c7f690c26c6e2866ee9476587c9ca4dcfb2239456f07b389487"
+      },
+      {
+        "relative": "src/utils/retargeting_utils.py",
+        "bytes": 991,
+        "sha256": "7fc23200a586880496182def6ba5ffbbac489533784fded807ad1a47dd44661d"
+      },
+      {
+        "relative": "src/utils/rprint.py",
+        "bytes": 248,
+        "sha256": "8697fd45b0bd42535eb0c93b5c68472c654f93704ab2f858e95d2bef0b106ece"
+      },
+      {
+        "relative": "src/utils/timer.py",
+        "bytes": 606,
+        "sha256": "cd3730a33be825f81ccb3dd14e9c60a71614e185a9f78211ecf6aa6e83aad88f"
+      },
+      {
+        "relative": "src/utils/video.py",
+        "bytes": 7339,
+        "sha256": "d2bac97ef24df26b80189ab494b14c0bdfa8657df32e06d4e262c40d7d8193a3"
+      },
+      {
+        "relative": "src/utils/viz.py",
+        "bytes": 524,
+        "sha256": "7ff26f1fe817739daf9ba2fe80fad70616e7d33775061ed484876370f7d841cf"
+      }
+    ],
+    "patch": null
+  }
+]

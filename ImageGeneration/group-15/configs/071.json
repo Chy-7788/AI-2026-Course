@@ -1,0 +1,129 @@
+{
+  "experiment": "071",
+  "source": "course/clfa_direction_sft_v1/train8_film_regularized071.py",
+  "recipe": {
+    "candidate_ids": [
+      "LP32_003",
+      "LP32_005",
+      "LP32_001",
+      "LP32_019",
+      "LP32_025",
+      "LP32_027",
+      "LPX128_023",
+      "LPX128_027"
+    ],
+    "b_id": "B01",
+    "split": "train",
+    "exposures_each": 128,
+    "microsteps": 1024,
+    "AdamW_updates": 1024,
+    "accumulation": 1,
+    "timestep": "003/005 exact first128058 draws; six067 private discrete uniform0..999 streams",
+    "noise": "003/005 exact first128058 seeds; six067 fixed namespace seeds; private CPU Torch Generator, no global draw",
+    "ordering": [
+      "LP32_005",
+      "LP32_003",
+      "LP32_001",
+      "LP32_019",
+      "LP32_025",
+      "LP32_027",
+      "LPX128_023",
+      "LPX128_027"
+    ],
+    "balanced_rounds": 128,
+    "loss": "own_teacher_region_weighted_epsilon_MSE + .1*same_weight_raw_G0_prediction_MSE + .01*FiLM_output_coefficient_L2",
+    "film_regularizer": {
+      "coefficient": 0.01,
+      "definition": "one quarter sum over four sites of mean(gamma(current_condition)^2)+mean(beta(current_condition)^2)",
+      "condition": "Same current own detached TRAIN66-standardized FP32[1,63] condition as epsilon forward",
+      "gamma_convention": "Delta gamma: native output is (1+gamma)*h+beta; zero coefficients preserve native",
+      "equal_site_weight": true,
+      "channel_mean_per_part": true,
+      "gamma_beta_parts_not_concatenated_mean": true,
+      "coordinate_L2_not_scale_invariant": true,
+      "naturalness_guarantee": false,
+      "causal_root_cause_proved": false,
+      "additional_linear_head_forwards_per_micro": 4,
+      "additional_G_E_VAE_forwards": 0,
+      "existing_prediction_trace_comparison_rtol": 1e-05,
+      "existing_prediction_trace_comparison_atol": 1e-08,
+      "single_combined_backward": true,
+      "coefficient_sweep": false
+    },
+    "anchor_coefficient": 0.1,
+    "motion_film_learning_rate": 0.001,
+    "native_LoRA_learning_rate": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0,
+    "gradient_clip_norm": 1.0,
+    "precision": "FP32",
+    "fresh_G0": true,
+    "failed_parent_loaded": false,
+    "auxiliary_loss": true,
+    "decoded_loss": false,
+    "eight_TRAIN_FiLM_regularized_trial": true,
+    "controlled_loss_only_ablation": true,
+    "condition_causality_claimed": false,
+    "generalization_claimed": false,
+    "TRAIN66_normalization_reused": true,
+    "eight_case_normalization_refit": false,
+    "selected_checkpoint": "Only final1024; no intermediate selection",
+    "automatic_extension": false
+  },
+  "interface": {
+    "name": "motion_delta_film031",
+    "condition_shape": [
+      1,
+      63
+    ],
+    "condition_dtype": "float32",
+    "condition": "TRAIN-normalized frozen LP post-stitch target-minus-B keypoint delta; not legacy DECA E63",
+    "scales": [
+      64,
+      32,
+      16,
+      8
+    ],
+    "native_channels": [
+      320,
+      640,
+      1280,
+      1280
+    ],
+    "formula": "h * (1 + gamma(delta_standardized)) + beta(delta_standardized)",
+    "film_initialization": "All four direct linear head weights and biases exactly zero",
+    "film_tensors": 8,
+    "film_parameters": 450560,
+    "native_LoRA_tensors": 256,
+    "native_LoRA_parameters": 829952,
+    "joint_tensors": 264,
+    "joint_parameters": 1280512,
+    "original_native_LoRA_initialization_required": true,
+    "old_heatmap_or_hidden_time_gate_loaded": false
+  },
+  "frozen_E": {
+    "model": "LivePortrait M and stitching",
+    "condition": "flatten(post_stitch_driven(A,B)-B_source), standardized with fixed TRAIN66 statistics",
+    "dimensions": 63
+  },
+  "inference": {
+    "resolution": 512,
+    "seed": 0,
+    "native_UNet_steps": 46,
+    "CFG": 0,
+    "eta": 1.0,
+    "precision": "FP32",
+    "FaRL": false,
+    "A_RGB_encoded": false,
+    "teacher_RGB_input": false
+  },
+  "checkpoint": {
+    "path": "outputs/course/clfa_direction_sft_v1/LP8_film_regularized071_train001/final.pt",
+    "bytes": 5216751,
+    "sha256": "d6ce38ff8120eee5f50eb6554f4fd1cdea48a7cba26898dc91744c3f84e0b4ae"
+  }
+}

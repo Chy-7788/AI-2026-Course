@@ -1,0 +1,44 @@
+[
+  {
+    "path": "weights/face_diffusion/512-inpainting-ema.ckpt",
+    "bytes": 5214921607,
+    "sha256": "2a208a7ded5d42dcb0c0ec908b23c631002091e06afe7e76d16cd11079f8d4e3",
+    "url": "https://huggingface.co/stabilityai/stable-diffusion-2-inpainting/resolve/main/512-inpainting-ema.ckpt"
+  },
+  {
+    "path": "weights/face_diffusion/facenet.pth",
+    "bytes": 111898327,
+    "sha256": "281cebca8662831adb987a874bdcb36e73f5b1c6dc5ee5878f305e985625d99b",
+    "url": null
+  },
+  {
+    "path": "weights/motion_teacher/liveportrait/base_models/motion_extractor.pth",
+    "bytes": 112545506,
+    "sha256": "251e6a94ad667a1d0c69526d292677165110ef7f0cf0f6d199f0e414e8aa0ca5",
+    "url": "https://huggingface.co/KlingTeam/LivePortrait/resolve/82a4fa6735ca58432b6ce39301b4b9ee066dea47/liveportrait/base_models/motion_extractor.pth"
+  },
+  {
+    "path": "weights/motion_teacher/liveportrait/retargeting_models/stitching_retargeting_module.pth",
+    "bytes": 2393098,
+    "sha256": "3652d5a3f95099141a56986aaddec92fadf0a73c87a20fac9a2c07c32b28b611",
+    "url": "https://huggingface.co/KlingTeam/LivePortrait/resolve/82a4fa6735ca58432b6ce39301b4b9ee066dea47/liveportrait/retargeting_models/stitching_retargeting_module.pth"
+  },
+  {
+    "path": "weights/motion_teacher/liveportrait/landmark.onnx",
+    "bytes": 114666491,
+    "sha256": "31d22a5041326c31f19b78886939a634a5aedcaa5ab8b9b951a1167595d147db",
+    "url": "https://huggingface.co/KlingTeam/LivePortrait/resolve/82a4fa6735ca58432b6ce39301b4b9ee066dea47/liveportrait/landmark.onnx"
+  },
+  {
+    "path": "weights/motion_teacher/insightface/models/buffalo_l/2d106det.onnx",
+    "bytes": 5030888,
+    "sha256": "f001b856447c413801ef5c42091ed0cd516fcd21f2d6b79635b1e733a7109dbf",
+    "url": "https://huggingface.co/KlingTeam/LivePortrait/resolve/82a4fa6735ca58432b6ce39301b4b9ee066dea47/insightface/models/buffalo_l/2d106det.onnx"
+  },
+  {
+    "path": "weights/motion_teacher/insightface/models/buffalo_l/det_10g.onnx",
+    "bytes": 16923827,
+    "sha256": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91",
+    "url": "https://huggingface.co/KlingTeam/LivePortrait/resolve/82a4fa6735ca58432b6ce39301b4b9ee066dea47/insightface/models/buffalo_l/det_10g.onnx"
+  }
+]
