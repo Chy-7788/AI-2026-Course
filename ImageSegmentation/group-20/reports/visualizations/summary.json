@@ -1,0 +1,43 @@
+{
+  "images": 12,
+  "images_with_gt": 12,
+  "sample_totals": {
+    "baseline": {
+      "tp": 623,
+      "fp": 62,
+      "fn": 63,
+      "small_hits": 195,
+      "gt": 686,
+      "small_gt": 239,
+      "precision": 0.9094890510948905,
+      "recall": 0.9081632653061225,
+      "small_recall": 0.8158995815899581
+    },
+    "improved": {
+      "tp": 642,
+      "fp": 20,
+      "fn": 44,
+      "small_hits": 224,
+      "gt": 686,
+      "small_gt": 239,
+      "precision": 0.9697885196374623,
+      "recall": 0.9358600583090378,
+      "small_recall": 0.9372384937238494
+    }
+  },
+  "paired": {
+    "gained": 49,
+    "lost": 30,
+    "small_gained": 32,
+    "small_lost": 3
+  },
+  "sampling": "Fixed packaged validation examples, including small-heavy and dense scenes; selected for demonstration, not an unbiased full-val estimate. No validation images are used for training; test has no GT.",
+  "score_threshold": 0.5,
+  "mask_iou_threshold": 0.5,
+  "matching": "Greedy by prediction score, one GT match per prediction and vice versa",
+  "caveat": "Selected examples and fixed-threshold matching are not COCO AP or an unbiased full-val estimate.",
+  "labels": {
+    "baseline": "Mask2Former RGB-D baseline",
+    "improved": "Mask2Former RGB-D improved"
+  }
+}
