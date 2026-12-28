@@ -1,8 +1,8 @@
 # RGB-D 改进前后对比 Demo
 
-此 Demo 比较四通道 **Mask2Former RGB-D baseline** 与最终 **Mask2Former RGB-D improved**。两者都接收同一 RGB-D 输入，按相同阈值显示预测。默认使用打包的验证图、深度和真实实例掩码；无需联网，也无需重新训练。
+此 Demo 比较四通道 **Mask2Former RGB-D baseline** 与最终 **Mask2Former RGB-D improved**。两者都接收同一 RGB-D 输入，按相同阈值显示预测。默认使用打包的验证图、深度和真实实例掩码。
 
-在提交包根目录执行，使用已经安装项目依赖的 Python：
+重新生成图集前，向第 20 组获取 `baseline_rgbd.pth` 和 `improved_rgbd.pth`，放到组目录下的 `weights/`。安装项目依赖后，从组目录运行以下命令。
 
 ```bash
 python demo/run_demo.py --gpu 0
