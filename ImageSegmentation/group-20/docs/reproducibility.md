@@ -10,8 +10,6 @@
 | 完整验证与预测 | 外部完整 `data-seq/` 与最佳权重 | 2,584 张 val 指标、2,112 张 test CSV |
 | 阶段训练 | 完整数据与对应初始化权重 | 重做六轮阶段，并选模、验证、导出 |
 
-模型权重由第 20 组通过课程渠道提供。取得后放到组目录下的 `weights/`，文件名和用途见下表。
-
 | 权重 | 作用 |
 |---|---|
 | `weights/baseline_rgbd.pth` | 原四通道 RGB-D 基线最佳第 6 轮；直接评估、预测 |
@@ -19,7 +17,7 @@
 | `weights/improved_rgbd.pth` | 最终改进版；最后六轮微调阶段的最佳第 1 轮 |
 | `weights/improved_init.pth` | 最后六轮微调阶段初始化，即前序几何门控 RGB-D 最佳第 6 轮 |
 
-基线从已有 RGB checkpoint 进入四通道 RGB-D 六轮。最终改进从前序几何门控 RGB-D checkpoint 进入小目标局部监督六轮。后者的初始化已经包含前序增强 RGB 和几何门控训练成果。取得初始化权重后，可以直接复现对应的六轮阶段。
+阶段路径为：基线从已有 RGB checkpoint 进入四通道 RGB-D 六轮；最终改进从前序几何门控 RGB-D checkpoint 进入小目标局部监督六轮。后者的初始化已经包含前序增强 RGB 和几何门控训练成果。本包提供当前阶段所需文件，不要求先重训这些历史阶段，也不声称从 COCO 开始重现全部历史。
 
 ## 2. 环境与设备
 
@@ -84,7 +82,7 @@ python tools/run.py evaluate --model baseline --data-root /path/to/data-seq --gp
 python tools/run.py evaluate --model improved --data-root /path/to/data-seq --gpu 0 --work-dir outputs/improved_val
 ```
 
-默认读取 `weights/` 中两套最佳权重，在 `annotations/val.json` 上做全量评估。每次工作目录保留解析配置、日志与结果。复核同模型的其他 checkpoint 时加 `--checkpoint /path/to/model.pth`。
+默认读取两套随包最佳权重，在 `annotations/val.json` 全量评估，不更新参数。每次工作目录保留解析配置、日志与结果。需改用同模型的其他 checkpoint 时加 `--checkpoint /path/to/model.pth`。
 
 | 模型 | APₛ | Mask AP | AP50 | AP75 | APm | APl |
 |---|---:|---:|---:|---:|---:|---:|

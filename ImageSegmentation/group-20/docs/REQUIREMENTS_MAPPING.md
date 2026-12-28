@@ -10,7 +10,7 @@
 | 至少一项小目标算法改进 | 几何门控、局部/边界监督、200 查询与候选质量排序 | 结合 `docs/model_card.md` 与对应源码检查 |
 | 主指标 Mask APₛ | 完整 val：0.324 → 0.594 | `results/` 指标与原始完整验证日志 |
 | 整体 Mask AP | 完整 val：0.643 → 0.823 | 同一 val 划分与 COCO evaluator |
-| 模型大小 | `project_summary.md` 的参数量和权重文件大小，来源见 `results/provenance.json` | 区分参数量、文件大小和训练状态体积 |
+| 模型大小 | 参数量、四份权重、文件哈希清单 | 区分参数量、文件大小和训练状态体积 |
 | 推理速度 | 最终方案历史计时与统一 benchmark 入口 | 同设备、输入列表、精度、预热与重复设置复测 |
 | 改进前后比较 | `project_summary.md`、指标及配对图集 | 核查完整方案结果与结论边界 |
 | 典型错误分析 | `reports/visualizations/index.html` 的同图与局部比较 | 查看漏检、未匹配预测和边界偏差 |

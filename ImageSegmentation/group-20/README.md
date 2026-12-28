@@ -1,6 +1,6 @@
 # 电子元器件 RGB-D 小目标实例分割
 
-本文件夹包含 **Mask2Former RGB-D 基线**与**最终改进版**的代码、固定配置、完整 test CSV、验证证据和配对 Demo。
+本文件夹整理了可独立使用的 **Mask2Former RGB-D 基线**与**最终改进版**，包含代码、固定配置、阶段初始化权重、最佳权重、完整 test CSV、验证证据和配对 Demo。默认使用已有成果；查看文档或运行检查不会启动训练。
 
 ## 结果
 
@@ -11,12 +11,6 @@
 | Mask2Former RGB-D 基线 |     0.324 |     0.643 |     0.866 |     0.698 |     0.698 |     0.701 |
 | 最终改进版             | **0.594** | **0.823** | **0.934** | **0.863** | **0.845** | **0.925** |
 | 绝对差值               |    +0.270 |    +0.180 |    +0.068 |    +0.165 |    +0.147 |    +0.224 |
-
-![完整验证集指标对比](reports/metric_comparison.png)
-
-![RGB-D 输入、真实掩码与改进前后预测](reports/visualizations/cases/201961005.png)
-
-完整案例图集可在克隆后用浏览器打开。[配对案例图集](reports/visualizations/index.html)
 
 改进包含独立几何分支、有效性门控、多尺度残差融合、小目标局部与边界监督、候选质量排序。上表比较的是经过多阶段训练的完整方案结果；**尚未完成系统的单模块消融**，不能把全部提升归因于某个结构。训练只用 train，val 用于评估与选模；test 无标注，仅输出预测。
 
@@ -38,15 +32,14 @@ results/                     指标、来源记录与原始验证证据
 assets/                      固定深度统计、test 元数据、任务要求
 environment/                 环境安装与版本记录
 docs/                        方法、数据、复现与要求映射说明
+MANIFEST.json                文件哈希清单
 ```
 
-全量评估或训练需要用 `--data-root` 指向课程提供的完整 `data-seq/`。仓库中的 `examples/` 用于配对 Demo。
+完整数据集和 Conda 环境未复制到包内。全量评估或训练需要另行指定原始 `data-seq/`；随包样例用于演示，不能代替完整 val。
 
 ## 快速使用
 
 在本文件夹根目录执行，先进入已安装项目依赖的 Python 环境，例如 `conda activate seq`。环境版本及安装步骤见 [environment/INSTALL.md](environment/INSTALL.md)。命令中的 `--gpu 0` 指物理 GPU 0，可按实际授权设备更改。
-
-重新运行 Demo 或评估前，向第 20 组获取模型权重，将 `baseline_rgbd.pth` 和 `improved_rgbd.pth` 放到组目录下的 `weights/`。运行包自检或重做阶段训练还需要对应的 `baseline_init.pth` 和 `improved_init.pth`。[权重与复现说明](docs/reproducibility.md)
 
 ```bash
 # 检查文件、权重和配置，不启动训练。
