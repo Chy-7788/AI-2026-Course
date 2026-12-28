@@ -1,0 +1,100 @@
+{
+  "mode": "demo",
+  "run_id": "decbb1bf2ed44a5db210d543802549ca",
+  "idea": "如何利用长期记忆与历史经验复用，减少 LLM Agent 在多步骤任务中的 Token 消耗，同时保持任务成功率？",
+  "execution_mode": "sequential",
+  "source_counts": {
+    "arxiv": 12,
+    "openalex": 12
+  },
+  "top_k": 5,
+  "status": "demo_completed",
+  "errors": [],
+  "candidate_count": 18,
+  "summaries": [
+    {
+      "paper_id": "demo:001",
+      "summary_scope": "demo_fixture"
+    },
+    {
+      "paper_id": "demo:002",
+      "summary_scope": "demo_fixture"
+    },
+    {
+      "paper_id": "demo:003",
+      "summary_scope": "demo_fixture"
+    },
+    {
+      "paper_id": "demo:004",
+      "summary_scope": "demo_fixture"
+    },
+    {
+      "paper_id": "demo:005",
+      "summary_scope": "demo_fixture"
+    }
+  ],
+  "main_agent_tool_calls": [
+    {
+      "time": "2026-12-28T11:37:29.562734+00:00",
+      "stage": "main_agent_tool_call",
+      "tool": "search_papers",
+      "arguments": {
+        "idea": "如何利用长期记忆与历史经验复用，减少 LLM Agent 在多步骤任务中的 Token 消耗，同时保持任务成功率？",
+        "k": 5,
+        "query": ""
+      },
+      "duration_seconds": 0.02511223300001575,
+      "status": "searched",
+      "controller": "scripted_demo",
+      "error": null
+    },
+    {
+      "time": "2026-12-28T11:37:29.590311+00:00",
+      "stage": "main_agent_tool_call",
+      "tool": "select_top_k_papers",
+      "arguments": {
+        "run_id": "decbb1bf2ed44a5db210d543802549ca"
+      },
+      "duration_seconds": 0.026624502999993638,
+      "status": "selected",
+      "controller": "scripted_demo",
+      "error": null
+    },
+    {
+      "time": "2026-12-28T11:37:29.666638+00:00",
+      "stage": "main_agent_tool_call",
+      "tool": "prepare_fulltexts",
+      "arguments": {
+        "run_id": "decbb1bf2ed44a5db210d543802549ca"
+      },
+      "duration_seconds": 0.07513508899998556,
+      "status": "fulltexts_ready",
+      "controller": "scripted_demo",
+      "error": null
+    },
+    {
+      "time": "2026-12-28T11:37:29.713842+00:00",
+      "stage": "main_agent_tool_call",
+      "tool": "summarize_selected_papers",
+      "arguments": {
+        "run_id": "decbb1bf2ed44a5db210d543802549ca"
+      },
+      "duration_seconds": 0.04658761199999617,
+      "status": "summarized",
+      "controller": "scripted_demo",
+      "error": null
+    },
+    {
+      "time": "2026-12-28T11:37:29.742999+00:00",
+      "stage": "main_agent_tool_call",
+      "tool": "generate_research_report",
+      "arguments": {
+        "run_id": "decbb1bf2ed44a5db210d543802549ca"
+      },
+      "duration_seconds": 0.028458698000008553,
+      "status": "demo_completed",
+      "controller": "scripted_demo",
+      "error": null
+    }
+  ]
+}
