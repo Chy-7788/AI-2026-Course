@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Historical snapshots are hash-sealed byte-for-byte. Do not normalize them.
+pipelines/** -text
+provenance/** -text
