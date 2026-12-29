@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+qwen_cache/
+rag_cache/
+.prediction_run.lock
+.qwen-offline-test-*/
+.pipeline-unit-test-*/

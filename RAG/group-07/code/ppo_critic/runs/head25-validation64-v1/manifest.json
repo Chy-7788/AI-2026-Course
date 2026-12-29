@@ -1,0 +1,53 @@
+{
+  "source_run_sha256": {
+    "/root/autodl-tmp/liuran-ppo/runs/value-head150-online25-control-v1": "b55e40805088ab4a5618f157f5dca20b27f53ebc6da9346746e4dd260482be56",
+    "/root/autodl-tmp/liuran-ppo/runs/value-head150-online25-warmed-v1": "8eaa2676d5fdba7702b81b36d598ef62ac2c4299572ff45f1e219deb39675514"
+  },
+  "checkpoint_hashes": {
+    "control25": {
+      "adapter_config.json": "1c406af3ed493f2e7e4647215ff4aac8473db826ea2ceec843464dde6f18c395",
+      "adapter_model.safetensors": "200a8349d151c8389f18b39be67ff6a10adcce45fe3f31001f11061aaea2e96b",
+      "value_head.safetensors": "e615dccf173b3767c71c66d2217514336df12a1ef9629316f1c8bc3246baae1b"
+    },
+    "warmed25": {
+      "adapter_config.json": "507631e928e10765d8de123b10f8380e9d34db0268bde7798dd2baf8f528fa46",
+      "adapter_model.safetensors": "bc1214497c1793a9b1a1f3c2994371e8cede3b0fbf5dea688c02a2f15df0a2b1",
+      "value_head.safetensors": "a0d0a267715ad7d6b298b4018bfc97237d8f86898f79ab78f2cb4e8b2d07b6b4"
+    }
+  },
+  "data_manifest_sha256": "b8cadd14e3bfea51796eb351929ba25c8abffa04a3a01b35edc68b29589f0498",
+  "policy_identity": {
+    "files": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "model-00001-of-00005.safetensors": "c5bdca22d2b7c9eb44ac873d6d184ad002d90e824fe40b7ef0c634cb022d7041",
+      "model-00002-of-00005.safetensors": "c6d24e74ed9f19061222eb5ce822970e3fb820ffbb8251f98f16819a608b140a",
+      "model-00003-of-00005.safetensors": "6bef02c8140201b871608e4a92a58cc91708d6ff4c0f346c37a27c0ddc14d8bd",
+      "model-00004-of-00005.safetensors": "7f7c2442ff62829c4f0d96ce4525e6d1dc2ac33083e01ba45452470428be3cb2",
+      "model-00005-of-00005.safetensors": "2f6d34bdc2967aea4841eb7494ed119a82caa8a675577a3f0ee64652599dde1b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+      "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+      "chat_template.jinja": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+      "model.safetensors.index.json": "5cc901562dd8d8910be3b7453ca9ab867c06f9312211c3bb1c82ccf687502753"
+    },
+    "model_fingerprint": "31e8b2663b8360075520b307db5a02f37cac88902e877362f1f4537787854489",
+    "tokenizer_fingerprint": "fbe786e359a9ca9b506feff24c8efaf1296b2c97cd1f782d81d7c99db1808c65"
+  },
+  "variants": [
+    "sft",
+    "control25",
+    "warmed25"
+  ],
+  "paired_training_questions": 100,
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "precision": "NF4 base / FP32 LoRA"
+  },
+  "answer_generation": {
+    "initial_cap": 2048,
+    "length_retry_cap": 4096,
+    "max_attempts": 224
+  },
+  "purpose": "primary comparison warmed25 vs control25; single-revision development evaluation, not final test"
+}

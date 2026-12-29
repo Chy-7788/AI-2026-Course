@@ -1,0 +1,49 @@
+{
+  "source_runs": {
+    "runs/5090-evidence-ablation-v1-control-seed42-001": "1dedca3d74f53b084f0ed542be80c0aca8c9465bf2b0c24d3661b6f7e9d56ed6",
+    "runs/5090-evidence-ablation-v1-no_evidence-seed42-15steps-001": "594149c4dcce19482870a711156eb7156f2d1d219ff204bbcbf66404aebf2207"
+  },
+  "data_manifest_sha256": "b8cadd14e3bfea51796eb351929ba25c8abffa04a3a01b35edc68b29589f0498",
+  "policy_identity": {
+    "files": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "model-00001-of-00005.safetensors": "c5bdca22d2b7c9eb44ac873d6d184ad002d90e824fe40b7ef0c634cb022d7041",
+      "model-00002-of-00005.safetensors": "c6d24e74ed9f19061222eb5ce822970e3fb820ffbb8251f98f16819a608b140a",
+      "model-00003-of-00005.safetensors": "6bef02c8140201b871608e4a92a58cc91708d6ff4c0f346c37a27c0ddc14d8bd",
+      "model-00004-of-00005.safetensors": "7f7c2442ff62829c4f0d96ce4525e6d1dc2ac33083e01ba45452470428be3cb2",
+      "model-00005-of-00005.safetensors": "2f6d34bdc2967aea4841eb7494ed119a82caa8a675577a3f0ee64652599dde1b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+      "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+      "chat_template.jinja": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+      "model.safetensors.index.json": "5cc901562dd8d8910be3b7453ca9ab867c06f9312211c3bb1c82ccf687502753"
+    },
+    "model_fingerprint": "31e8b2663b8360075520b307db5a02f37cac88902e877362f1f4537787854489",
+    "tokenizer_fingerprint": "fbe786e359a9ca9b506feff24c8efaf1296b2c97cd1f782d81d7c99db1808c65"
+  },
+  "checkpoint_hashes": {
+    "control15": {
+      "adapter_config.json": "60d49d85bc011833145107a41aec616bd0c949218d6bc132a71b78dbf2679c54",
+      "adapter_model.safetensors": "724ada616bd24d89c41953e01e28797942abe9c397ccab3ec6cbe81d1f456511",
+      "value_head.safetensors": "133fcd17dffe1c2ab55c90c076af8697a97b4717254cd8f696e1409f9509da11"
+    },
+    "no_evidence15": {
+      "adapter_config.json": "5c5ade8fe51701026699ff728031715a331c6607e6862d7d45d26600268ae774",
+      "adapter_model.safetensors": "dc6215eb522de52ab6e3a0569c82b7fdf2caaf912b7755f8e399dea6c2d21e1e",
+      "value_head.safetensors": "3e16dfb31301ad2e0ed733195e309ab3f89f09e216fc3b330ffcb4dcdf221465"
+    }
+  },
+  "variants": [
+    "sft",
+    "control15",
+    "no_evidence15"
+  ],
+  "matched_training_questions": 60,
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "batch_size": 1,
+    "precision": "NF4 base / FP32 LoRA"
+  },
+  "purpose": "single-revision development evaluation; primary comparison no_evidence15 vs control15"
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "prompt_format": "hewenjie-system-user-v1",
+  "split_verification": "complete_manifest",
+  "source_files": {
+    "train.jsonl": "ba38aa9c00c7cf812af9311950effb64270a59ec0d2d9c408582b5efe9157301",
+    "val.jsonl": "88176a97067b20faa3ac0b78abdce12c27374f87edd941e659f96878947767e3"
+  },
+  "source_completion_sha256": "2bee28ff5bf7b02846ce3cbacfbf9beeb6fa62c5da4afe594432a4c082914501",
+  "sft_adapter_sha256": "050bd85ad9737cf9fdce010bea86be1e9b037f5711588c4eb371c52524cf8a5c",
+  "counts": {
+    "train": 5456,
+    "validation": 428
+  },
+  "system_prompt_sha256": [
+    "185ca50627411346e66f71f0dfd7a395730aaa60251e0faf1521154664f2e5f4"
+  ],
+  "files": {
+    "train.json": "85f563fa26d9644598f21e8b43dacae5e3ef680178ec5823a672600d122045b0",
+    "validation.json": "41cc0ee6328b69b7af00da0eff9cb276ad894be280649088148f1466d220531e",
+    "splits.json": "238336122af2ee0e74161f2ff80217607911a52b819fff5de6bd03a9e98a9029",
+    "dataset_info.json": "b1f0467fc924e87c018dedfc81bb685c169717927c1cce7bf74e6dd7ea360944"
+  },
+  "protocol_file": "protocol.json",
+  "protocol_sha256": "751bc0cf02e50986d256efca86e8e9cdc8a45cbc5db59b7870bf90cf00ab3260",
+  "full_pass": {
+    "source_manifest_sha256": "b481d7cbaf2689a920df7ba3b88e2b7c4f22e5cdf7b5962ecea98f2029e484bd",
+    "unique_questions": 5453,
+    "padding_duplicates": 3,
+    "padding_question_ids": [
+      "train_163287",
+      "train_120969",
+      "train_40417"
+    ],
+    "note": "Original 5453 rows retained in full. Three explicit duplicates prevent dropped final batch."
+  }
+}

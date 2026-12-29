@@ -1,0 +1,8 @@
+{
+  "count": 5453,
+  "split": "train",
+  "states_sha256": "6d44f5a6d4c0eac14f6e590913e2bb30b3c9958e1414830f044f78129c4e6e29",
+  "sft_adapter_sha256": "050bd85ad9737cf9fdce010bea86be1e9b037f5711588c4eb371c52524cf8a5c",
+  "prepared_manifest_sha256": "04a0458bbe55c5ccedad2b7876b8c425170b99192c737e1abcacfb3e1c29eed3",
+  "note": "Gold stays inside reward environment; not registered as policy training input."
+}

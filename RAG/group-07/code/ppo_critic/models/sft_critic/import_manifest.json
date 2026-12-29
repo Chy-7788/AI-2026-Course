@@ -1,0 +1,13 @@
+{
+  "files": {
+    "adapter_config.json": "0c452d64d3bccf1ad9a19024b78e3f1ca103a98b077ab410f5e5bc3543cf17a1",
+    "adapter_model.safetensors": "050bd85ad9737cf9fdce010bea86be1e9b037f5711588c4eb371c52524cf8a5c",
+    "training_complete.json": "2bee28ff5bf7b02846ce3cbacfbf9beeb6fa62c5da4afe594432a4c082914501",
+    "data_stats.json": "98f885889d6d4d76c66ca5f0fc51a3a31ce7a95cfa6025f7963907d892e26d44",
+    "tokenizer.json": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+    "tokenizer_config.json": "a6c116761af9f371c68fd4a2da6e3cf6b3a4b41148f38eca4047aecfccdb6403",
+    "special_tokens_map.json": "1b1835caa5b4d70acaa210fa222b0036f1882f9525c4660fd4810fb3e1e40ff8"
+  },
+  "source": "source_files/Desktop/project/critic_fresh_results/adapter_full",
+  "note": "Adapter only; not a full backbone or reward model."
+}

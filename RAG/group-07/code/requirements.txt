@@ -1,0 +1,5 @@
+requests
+numpy>=1.24,<3
+pandas>=2,<3
+tqdm
+matplotlib>=3.7,<4

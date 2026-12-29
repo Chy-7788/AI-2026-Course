@@ -1,0 +1,4 @@
+# Keep frozen evaluation input and code bytes consistent across platforms.
+code/evaluation/code/*.py -text
+code/evaluation/code/criticlab/*.py -text
+code/evaluation/results/selected_ids_2691.json -text
