@@ -1,0 +1,112 @@
+{
+  "models": {
+    "baseline": {
+      "checkpoint_sha256": "7610f5d5ed9943aa830bd0c4c9907456ec3ffde0aff0498c456511ddc1d18801",
+      "source_sha256": "16b3feb4d5bbb2b4eb2ddcf49c51d902c0fc1bdd1ccec9955c5ec1bf2d515cb5",
+      "config_sha256": "1f9a733e75e714a7e36a9dbdb60fb8bbefc55c4754417336dbe8a1d354c7fe71",
+      "prediction_score_threshold": 0.05
+    },
+    "improved": {
+      "checkpoint_sha256": "c58a15d6f8ee0a7a4da814ab76d843e0fd886061651e4e317c461c278776ae5a",
+      "source_sha256": "16b3feb4d5bbb2b4eb2ddcf49c51d902c0fc1bdd1ccec9955c5ec1bf2d515cb5",
+      "config_sha256": "82a10c5249ab336aa8962475b3129be30cb4b855146ba3ca7297245b8284f84a",
+      "prediction_score_threshold": 0.05
+    }
+  },
+  "inputs": {
+    "201961005": {
+      "rgb_sha256": "5f2e28b8d7368a0966f317c07b87e51fa34b6d5927d70d032ecc0fd94db15ba3",
+      "depth_sha256": "73495f33354fb8fe8a8646ad5cd390634a5fd80facd88da2e5df390ad933a096",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "201961006": {
+      "rgb_sha256": "dfe73d6fa543040f01c581a3645f501bb56bd0984c6a10d158b62b760e795e55",
+      "depth_sha256": "aff52a3e9e4792eaba569c115a60549c51776507d70c2c9bba41b8d0cee0bd9f",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "201961007": {
+      "rgb_sha256": "fa31ffa9c8444c14832ccb6bc3b129565a73c458ecf8186b04328a04192f7702",
+      "depth_sha256": "f735ac8b564d5dd29123c8d55709fa55438b845e412a79a701f7682c5c268fe3",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "201961008": {
+      "rgb_sha256": "fe882e950a680bc4ea03e888554043a172564190cbf8260e0a353ac53fb73c02",
+      "depth_sha256": "b9aef27e428c66ec280493769a700c24286fa11caa984caac01bd7f0875a1259",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "201974002": {
+      "rgb_sha256": "7db2f726e1a987d952e4370de1307ad7305912ca1c2371677de18a160f1ec545",
+      "depth_sha256": "0ece52d50db12850aadfc131904dcb480ac9e53cbdc63c4d0085707f58fe484f",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "201977002": {
+      "rgb_sha256": "18c25be533f1fbfdc1cf025339374f95bc4e4a84e68cf9fee71afcec73cad7b1",
+      "depth_sha256": "a5be13e6651144fefbe66daa5b6bf57f5814d227b96dc0dc36c19b3e6b2905f6",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "201983002": {
+      "rgb_sha256": "b5bfd5c86a7943ede6eacb436956a16302236d545cc8bdef6c56f521c14350b1",
+      "depth_sha256": "3b4434a66916dd320cf16724465afeeec7bf52559f6772db205a41744d969405",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "201985002": {
+      "rgb_sha256": "4e5a3fa360ca9420dd6322ba230a2ed2aa5dcf8781f94f072220fc34573b4ac1",
+      "depth_sha256": "6d95541117901baf8eeb39c9bf02d3766e50b956e187f3b8f048b0c4e90925c7",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "201987004": {
+      "rgb_sha256": "85ead6759106c90bbbabc62f0fd600d0d4de6592664cb78b501818b9a2117dd5",
+      "depth_sha256": "49e59a63b9e82c6772ec8197668895b0506bc6b8ee8d816105cc289befc4185a",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "202103001": {
+      "rgb_sha256": "9611bdd29ce2fa651c28717b15dae936db9b0a58906a8b69bf3cdce465b518a4",
+      "depth_sha256": "c3962734c7c13018e6cd321915b335f0c1636d17b688fff72b5f360524a6d03a",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "202197008": {
+      "rgb_sha256": "49a8281a0383ee01fa7da4b5bebc4e7972848fdaea61bc189eb72d1b6804b867",
+      "depth_sha256": "39116878b02e32145788f147d1ae675dd283c639e021601c6f2661d9b12de98d",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    },
+    "202206002": {
+      "rgb_sha256": "3b2b561fee18cb08b096ed0a1158bed27832e8799b02982d4b2399299b7f4c72",
+      "depth_sha256": "ed57d289b97034463b2517c04de6c7fcde8659e5a39a83ce428c08d555dbc08f",
+      "depth_scale_m": 0.0001,
+      "depth_invalid_code": 0
+    }
+  },
+  "image_ids": [
+    201961005,
+    201961006,
+    201961007,
+    201961008,
+    201974002,
+    201977002,
+    201983002,
+    201985002,
+    201987004,
+    202103001,
+    202197008,
+    202206002
+  ],
+  "source": "Packaged val examples",
+  "device": "cuda",
+  "physical_gpu": 0,
+  "thresholds": {
+    "prediction_cache": 0.05,
+    "visualization_score": 0.5,
+    "mask_iou": 0.5
+  }
+}
