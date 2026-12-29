@@ -1,0 +1,13 @@
+/.venv/
+/venv/
+/.env
+/.env.*
+/data/
+/models/
+/runs/
+/private/
+~$*
+*.zip
+*.safetensors
+*.ckpt
+*.pt
