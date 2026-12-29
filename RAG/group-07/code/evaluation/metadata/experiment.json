@@ -1,0 +1,131 @@
+{
+  "scope": "fixed_unified_2691",
+  "n": 2691,
+  "created_at": "2026-10-31T11:59:20.733459+00:00",
+  "input_sha256": {
+    "data": "6ee0bac4672c96b844b40b4d3a05328cf53ad528fb787a69a20620275ba93874",
+    "initial_cache": "644be83688fdb5f4d26f5826a66ff0397c6a23c57b809056a5ca589166ce272f"
+  },
+  "selected_ids_sha256": "258e03c5041afe873a8823dce37f14ad02ff018ec3003cc09d5dd5cb9f9f4dc6",
+  "scoring_standard": "relaxed_substring_yesno_v1",
+  "timing_standard": "cached_stages_trace_io_excluded_v2",
+  "settings": {
+    "max_revisions": 3,
+    "max_critiques": 4,
+    "critic_max_tokens": 384,
+    "revision_max_tokens": 512,
+    "temperature": 0,
+    "precision": "nf4",
+    "warmup_calls": 1,
+    "max_tpm": 45000
+  },
+  "models": {
+    "sft": {
+      "base_expected_repository": "meta-llama/Llama-3.1-8B-Instruct",
+      "base_files_sha256": {
+        "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+        "generation_config.json": "189fb0c0d7fd8a527db217c0a60a0e013f0394cd8800f9697a666a9e75e5f7fd",
+        "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+        "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+        "model.safetensors.index.json": "146776fce3f6db1103aa6f249e65ee5544c5923ce6f971b092eee79aa6e5d37b"
+      },
+      "base_weights_sha256": {
+        "model-00001-of-00004.safetensors": "2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668",
+        "model-00002-of-00004.safetensors": "09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15",
+        "model-00003-of-00004.safetensors": "fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa",
+        "model-00004-of-00004.safetensors": "92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b"
+      },
+      "adapter_weights_sha256": "050bd85ad9737cf9fdce010bea86be1e9b037f5711588c4eb371c52524cf8a5c",
+      "adapter_config_sha256": "0c452d64d3bccf1ad9a19024b78e3f1ca103a98b077ab410f5e5bc3543cf17a1",
+      "training_steps": 682,
+      "precision": "nf4",
+      "base_kind": "raw_llama_nf4_plus_sft_lora",
+      "training_complete": true,
+      "weights_included": false
+    },
+    "ppo275": {
+      "base_expected_repository": "LLM-Research/Meta-Llama-3.1-8B-Instruct",
+      "base_files_sha256": {
+        "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+        "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+        "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+        "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+        "chat_template.jinja": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+        "model.safetensors.index.json": "5cc901562dd8d8910be3b7453ca9ab867c06f9312211c3bb1c82ccf687502753"
+      },
+      "base_weights_sha256": {
+        "model-00001-of-00005.safetensors": "c5bdca22d2b7c9eb44ac873d6d184ad002d90e824fe40b7ef0c634cb022d7041",
+        "model-00002-of-00005.safetensors": "c6d24e74ed9f19061222eb5ce822970e3fb820ffbb8251f98f16819a608b140a",
+        "model-00003-of-00005.safetensors": "6bef02c8140201b871608e4a92a58cc91708d6ff4c0f346c37a27c0ddc14d8bd",
+        "model-00004-of-00005.safetensors": "7f7c2442ff62829c4f0d96ce4525e6d1dc2ac33083e01ba45452470428be3cb2",
+        "model-00005-of-00005.safetensors": "2f6d34bdc2967aea4841eb7494ed119a82caa8a675577a3f0ee64652599dde1b"
+      },
+      "adapter_weights_sha256": "cf72fb4ba8c382298eaff81279aedd7d1616dbe98d52bf86e92d0dbf104a0168",
+      "adapter_config_sha256": "7c74268245d6cc16e09facb8c346a6fe8c9de66c982a7d39f0c9676fad3b0791",
+      "training_steps": 550,
+      "precision": "nf4",
+      "base_kind": "bf16_merged_sft_then_nf4_plus_ppo_lora",
+      "training_complete": false,
+      "weights_included": false,
+      "checkpoint_rollout_batches": 275,
+      "training_run_status": {
+        "status": "failed",
+        "exit_code": -15,
+        "training_completed": false
+      },
+      "artifact_status": "saved_checkpoint_validated"
+    }
+  },
+  "qwen_model": "Qwen/Qwen2.5-7B-Instruct",
+  "api_base_url": "https://api.siliconflow.cn/v1",
+  "exclusions_note": "Registered RM preference and known demonstration question IDs are excluded. Other upstream usage relies on delivery records and source-owner confirmation, without a complete independent training/validation audit.",
+  "notes": [
+    "This package represents the unified 2691-question evaluation.",
+    "Stored predictions, scores, counts and timings are unchanged.",
+    "Trace references are relative; each trace file contains one object per question with the complete events list.",
+    "Model identity fields in traces are normalized from machine-local paths to portable names.",
+    "Original per-record config_id values are retained as audit identities, not grouping variables.",
+    "Model weights and API credentials are not included."
+  ],
+  "original_unified_results_sha256": {
+    "baseline": "e982b0e76268715e65311185b61300031ec98b390510bbd66e912f4e7d8f108e",
+    "sft": "037f38300e159b175f875d58ba0a031401febc81ce1d32fe4fdb34046757fd27",
+    "ppo275": "e2246d2c65f9302599fdce28c45e02b6621bf5375e7e177e114273d17520d9b1"
+  },
+  "original_core_code_sha256": {
+    "evaluate.py": "f867f1e389b6c4a0da18d1fe7f8e1253ee26f2752179ecf9eb16506162dd3fb6",
+    "timing.py": "97d2fdcb5298045788249a6ae30b13c587d4c47b53330eef0f675cbf50da66d8",
+    "qwen_client.py": "17faab1f85bb411ad93c57b431c1a92fe2a335ff19173cf3800e236374502b9b"
+  },
+  "export_changes": [
+    "relative trace references",
+    "one complete trajectory object per question",
+    "portable trace model identity names",
+    "additional flat per-question timing columns"
+  ],
+  "expected_counts": {
+    "baseline": {
+      "correct": 1160,
+      "em": 1068,
+      "errors": 0
+    },
+    "sft": {
+      "correct": 1248,
+      "em": 1143,
+      "errors": 1
+    },
+    "ppo275": {
+      "correct": 1252,
+      "em": 1130,
+      "errors": 1
+    }
+  },
+  "inference_code_sha256": {
+    "evaluate.py": "17cba99351065488917e9a2af0d9b3e91e169f6962cd4a43946931bb0e3db039",
+    "timing.py": "97d2fdcb5298045788249a6ae30b13c587d4c47b53330eef0f675cbf50da66d8",
+    "qwen_client.py": "17faab1f85bb411ad93c57b431c1a92fe2a335ff19173cf3800e236374502b9b",
+    "run_evaluation.py": "a527d9146d3ba1dfbf4576d01ea7f032d2a9aa483c7ce7b7efef12e86d6d75b3",
+    "criticlab/models.py": "a29a4e9613c8931964f4352a4ec4b2ecfc70365fe01846085cc02cbc7f347295",
+    "criticlab/prompts.py": "a030460b13ce901525baca952f310f1b32b0d065b6f1f0c3675242c46011baff"
+  }
+}

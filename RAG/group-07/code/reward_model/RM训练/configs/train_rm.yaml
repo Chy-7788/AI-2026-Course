@@ -1,0 +1,50 @@
+# Reward Model 训练配置（本次训练实际采用）
+# 框架：LLaMA-Factory，stage=rm
+# 基座：Llama-3.1-8B-Instruct + LoRA（4-bit QLoRA）
+# 数据：rm_preference（登记于 LLaMA-Factory/data/dataset_info.json，
+#       file_name=rm_data_prompt.jsonl, ranking=true,
+#       columns.prompt/chosen/rejected）
+
+### 模型
+model_name_or_path: /root/autodl-tmp/models/Llama-3.1-8B-Instruct
+template: llama3
+trust_remote_code: true
+
+### 方法
+stage: rm
+finetuning_type: lora
+lora_rank: 8
+lora_alpha: 16
+lora_target: all
+quantization_bit: 4
+
+### 数据集
+dataset: rm_preference
+cutoff_len: 8192
+preprocessing_num_workers: 16
+
+### 输出
+output_dir: saves/llama3_1_8b/lora/rm
+logging_steps: 1
+save_steps: 500
+plot_loss: true
+overwrite_output_dir: true
+
+### 训练
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-4
+num_train_epochs: 1.0
+max_steps: 34
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true
+gradient_checkpointing: true
+do_train: true
+do_eval: true
+
+### 评估
+val_size: 0.1
+per_device_eval_batch_size: 1
+eval_strategy: steps
+eval_steps: 500

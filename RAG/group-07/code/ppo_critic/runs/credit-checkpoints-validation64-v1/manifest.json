@@ -1,0 +1,59 @@
+{
+  "source_run_sha256": "aad5a55eb9f474a0533cf3b4137d2214e3e04eace2d7fb6b7b6fce281423efbb",
+  "checkpoint_hashes": {
+    "ppo_batch100": {
+      "adapter_config.json": "7c74268245d6cc16e09facb8c346a6fe8c9de66c982a7d39f0c9676fad3b0791",
+      "adapter_model.safetensors": "438105a03823b8135256049c0c99ea99d020ae1524cdda3f19e5b984b700768c",
+      "value_head.safetensors": "e31c576f7c257a59242e2255031ba7ec48f5a97d0233d2d8c992878169adf76d"
+    },
+    "ppo_batch275": {
+      "adapter_config.json": "7c74268245d6cc16e09facb8c346a6fe8c9de66c982a7d39f0c9676fad3b0791",
+      "adapter_model.safetensors": "cf72fb4ba8c382298eaff81279aedd7d1616dbe98d52bf86e92d0dbf104a0168",
+      "value_head.safetensors": "7d8e6ad90ab4f1fd982aa4f8712610d9acdf1abc6f727d86d5fcae3182940ee2"
+    }
+  },
+  "checkpoint_counts": {
+    "ppo_batch100": {
+      "rollout_batches": 100,
+      "optimizer_updates_this_run": 200
+    },
+    "ppo_batch275": {
+      "rollout_batches": 275,
+      "optimizer_updates_this_run": 550
+    }
+  },
+  "data_manifest_sha256": "b8cadd14e3bfea51796eb351929ba25c8abffa04a3a01b35edc68b29589f0498",
+  "policy_identity": {
+    "files": {
+      "config.json": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+      "model-00001-of-00005.safetensors": "c5bdca22d2b7c9eb44ac873d6d184ad002d90e824fe40b7ef0c634cb022d7041",
+      "model-00002-of-00005.safetensors": "c6d24e74ed9f19061222eb5ce822970e3fb820ffbb8251f98f16819a608b140a",
+      "model-00003-of-00005.safetensors": "6bef02c8140201b871608e4a92a58cc91708d6ff4c0f346c37a27c0ddc14d8bd",
+      "model-00004-of-00005.safetensors": "7f7c2442ff62829c4f0d96ce4525e6d1dc2ac33083e01ba45452470428be3cb2",
+      "model-00005-of-00005.safetensors": "2f6d34bdc2967aea4841eb7494ed119a82caa8a675577a3f0ee64652599dde1b",
+      "tokenizer.json": "79e3e522635f3171300913bb421464a87de6222182a0570b9b2ccba2a964b2b4",
+      "tokenizer_config.json": "177c7b61e616fecb84c17ce0591acb92c6c4d60e9ac5ababfb940ff23bbcd424",
+      "special_tokens_map.json": "6f38c73729248f6c127296386e3cdde96e254636cc58b4169d3fd32328d9a8ec",
+      "chat_template.jinja": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+      "model.safetensors.index.json": "5cc901562dd8d8910be3b7453ca9ab867c06f9312211c3bb1c82ccf687502753"
+    },
+    "model_fingerprint": "31e8b2663b8360075520b307db5a02f37cac88902e877362f1f4537787854489",
+    "tokenizer_fingerprint": "fbe786e359a9ca9b506feff24c8efaf1296b2c97cd1f782d81d7c99db1808c65"
+  },
+  "variants": [
+    "sft",
+    "ppo_batch100",
+    "ppo_batch275"
+  ],
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "precision": "NF4 base / FP32 LoRA"
+  },
+  "answer_generation": {
+    "initial_cap": 2048,
+    "length_retry_cap": 4096,
+    "max_attempts": 224
+  },
+  "purpose": "repeatedly-used 64-question development diagnostic; not final test or multi-round evaluation"
+}

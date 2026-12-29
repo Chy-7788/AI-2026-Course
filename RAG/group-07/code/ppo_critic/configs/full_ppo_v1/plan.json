@@ -1,0 +1,13 @@
+{
+  "unique_training_questions": 5453,
+  "updated_samples": 5456,
+  "padding_duplicates": 3,
+  "optimizer_updates": 1364,
+  "max_qwen_attempts": 5584,
+  "max_extra_retry_attempts": 128,
+  "initialization": "fresh PPO adapter on original merged SFT",
+  "evidence_support_enabled": false,
+  "validation_test_unchanged": true,
+  "qwen_max_tokens": 2048,
+  "limitation": "Checkpoint weights are saved every 25 steps; exact optimizer/RNG resume remains unsupported. This changes the Qwen output cap from 512 to 2048; use a matched cap for subsequent SFT/PPO evaluation."
+}

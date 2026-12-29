@@ -1,0 +1,18 @@
+{
+  "train": {
+    "rows": 5453,
+    "classes": {
+      "Bad": 4267,
+      "Good": 1186
+    },
+    "max_tokens": 3393
+  },
+  "val": {
+    "rows": 428,
+    "classes": {
+      "Bad": 330,
+      "Good": 98
+    },
+    "max_tokens": 2756
+  }
+}

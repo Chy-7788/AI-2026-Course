@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/hiyouga/LLaMA-Factory.git",
+  "tag": "v0.9.3",
+  "commit": "ca75f1edf3cb50343ed1c98605141c3e22075b5f",
+  "python": "3.11",
+  "status": "Source inspected; Linux installation and CUDA training pending server access."
+}

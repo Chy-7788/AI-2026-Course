@@ -1,0 +1,45 @@
+{
+  "note": "完整大模型保留在原下载目录。文件哈希参考各run.json的policy_identity及RM交付清单。",
+  "external_model_files": [
+    {
+      "path": "models/critic_sft_merged/model-00001-of-00005.safetensors",
+      "bytes": 3963695640
+    },
+    {
+      "path": "models/critic_sft_merged/model-00002-of-00005.safetensors",
+      "bytes": 3926025392
+    },
+    {
+      "path": "models/critic_sft_merged/model-00003-of-00005.safetensors",
+      "bytes": 3926025456
+    },
+    {
+      "path": "models/critic_sft_merged/model-00004-of-00005.safetensors",
+      "bytes": 3926025456
+    },
+    {
+      "path": "models/critic_sft_merged/model-00005-of-00005.safetensors",
+      "bytes": 318784424
+    },
+    {
+      "path": "models/Llama-3.1-8B-Instruct/model-00001-of-00004.safetensors",
+      "bytes": 4976698672
+    },
+    {
+      "path": "models/Llama-3.1-8B-Instruct/model-00002-of-00004.safetensors",
+      "bytes": 4999802720
+    },
+    {
+      "path": "models/Llama-3.1-8B-Instruct/model-00003-of-00004.safetensors",
+      "bytes": 4915916176
+    },
+    {
+      "path": "models/Llama-3.1-8B-Instruct/model-00004-of-00004.safetensors",
+      "bytes": 1168138808
+    },
+    {
+      "path": "models/Llama-3.1-8B-Instruct/original/consolidated.00.pth",
+      "bytes": 9885712384
+    }
+  ]
+}

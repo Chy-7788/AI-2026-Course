@@ -1,0 +1,38 @@
+{
+  "purpose": "paired citation-overlap reward ablation, not a proven improved reward",
+  "audit_sha256": "0a98d5c756c0c6028418227744f0aa40e6fbe8a589b74a619ce206949d6486fe",
+  "files": {
+    "configs/evidence_ablation_v1/control_seed42.yaml": "1e6e7f9e29c028b131ed9db713db69b097d4bd0383f75816a6b14ec5a4038dc0",
+    "configs/evidence_ablation_v1/no_evidence_seed42.yaml": "69f3a9e6f5eec6e058cb18931e93b868cce4457de1e8a82c01ad7ebba1530e28",
+    "configs/evidence_ablation_v1/reward_control.yaml": "c8092dff958b71afab3f221b9af46143de96aede4026414ba435b040f8394872",
+    "configs/evidence_ablation_v1/reward_no_evidence.yaml": "487b444f3fadc4e055c2d95923f1942f3233ec1141ffb3138cfba60ee0f9c3c3"
+  },
+  "runs": [
+    {
+      "name": "control",
+      "experiment": "configs/evidence_ablation_v1/control_seed42.yaml",
+      "run_dir": "runs/5090-evidence-ablation-v1-control-seed42-001",
+      "max_updates": 20,
+      "max_qwen_calls": 80
+    },
+    {
+      "name": "no_evidence",
+      "experiment": "configs/evidence_ablation_v1/no_evidence_seed42.yaml",
+      "run_dir": "runs/5090-evidence-ablation-v1-no_evidence-seed42-001",
+      "max_updates": 20,
+      "max_qwen_calls": 80
+    }
+  ],
+  "seed": 42,
+  "shared_initialization": "fresh PPO LoRA on identical original merged SFT base",
+  "total_max_updates": 40,
+  "total_max_qwen_calls": 160,
+  "stopping_policy": "stop pair if any run fails; no automatic continuation or paid-call retry",
+  "comparison": "same frozen 64 development questions after both complete",
+  "limitations": [
+    "single seed pilot",
+    "RM delta may still reflect flawed evidence",
+    "no semantic entailment reward added",
+    "not comparable as a strict uninterrupted control to the prior 15+5 run"
+  ]
+}

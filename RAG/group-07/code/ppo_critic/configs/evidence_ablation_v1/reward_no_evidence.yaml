@@ -1,0 +1,30 @@
+backend: answer_bridge
+reward_id: hua-answer-evidence-ablation-v1-db1e6338124c
+use_scope: protocol_v2_training
+rm_base: models/Llama-3.1-8B-Instruct
+rm_adapter: models/answer_rm_hua_v1
+rm_device: cpu
+delivery_manifest: models/answer_rm_hua_v1/delivery_manifest.json
+states: data/answer_bridge/states.json
+states_manifest: data/ppo_protocol_v2/bridge_states_manifest.json
+qwen_url: https://api.siliconflow.cn/v1/chat/completions
+qwen_model: Qwen/Qwen2.5-7B-Instruct
+qwen_token_env: SILICONFLOW_API_KEY
+qwen_max_tokens: 512
+max_qwen_calls: 80
+rm_weight: 0.25
+weights:
+  final_correctness: 1.0
+  f1_improvement: 1.0
+  stop_judgment: 1.0
+  evidence_support: 1.0
+  revision_penalty: 0.5
+enabled:
+  final_correctness: true
+  f1_improvement: true
+  stop_judgment: true
+  evidence_support: false
+  revision_penalty: true
+max_optimizer_updates: 20
+protocol_sha256: 751bc0cf02e50986d256efca86e8e9cdc8a45cbc5db59b7870bf90cf00ab3260
+qwen_timeout_seconds: 300

@@ -1,0 +1,48 @@
+{
+  "annotation_model": "/root/autodl-tmp/models/Llama-3.1-8B-Instruct",
+  "annotation_method": "reference_guided_llama_bootstrap",
+  "answer_supervision": "normalized exact match to ground_truth.answers",
+  "rationale_supervision": "Llama compares candidate rationale and gold_rationale, then verifies retrieved evidence",
+  "critic_inputs_contain_ground_truth": false,
+  "qwen_used_as_reviewer": false,
+  "seed": 42,
+  "train_val_overlap": 0,
+  "test_eval_overlap": 0,
+  "splits": {
+    "train": {
+      "rows": 503,
+      "class_counts": {
+        "Bad": 380,
+        "Good": 123
+      },
+      "sha256": "58d78fe87b8768f4124d23941e770782f1e5234a39f9128e9a899eb5482f40c3",
+      "selected_rows": 512,
+      "rejected_ids": [
+        "train_88136",
+        "train_164401",
+        "train_122637",
+        "train_91131",
+        "train_146835",
+        "train_109675",
+        "train_164389",
+        "train_31272",
+        "train_81763"
+      ],
+      "reference_conflicts": 11
+    },
+    "val": {
+      "rows": 127,
+      "class_counts": {
+        "Bad": 100,
+        "Good": 27
+      },
+      "sha256": "e0f44d958020dad305cca74d039290959f27b6a06a8eebfff909aeff34537f10",
+      "selected_rows": 128,
+      "rejected_ids": [
+        "train_144086"
+      ],
+      "reference_conflicts": 1
+    }
+  },
+  "limitation": "Llama-assisted bootstrap labels require human auditing; they are not independent human critic gold labels."
+}
