@@ -1,0 +1,20 @@
+# Python 缓存、虚拟环境和临时文件
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.tmp
+*.temp
+
+# 运行输出、完整数据集和模型权重
+/code/outputs/
+/code/data-seq/
+/code/weights/
+/data-seq/
+/results/reports/visualizations/cache/
+/results/verification/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
